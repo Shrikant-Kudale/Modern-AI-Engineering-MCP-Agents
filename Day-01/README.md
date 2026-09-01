@@ -43,3 +43,5 @@ request -> router -> retriever -> generator -> verifier -> response
 
 ## Run
 `python compound_system.py` and `python token_budget.py`
+
+<!-- Revision 2 | 2026-09-01 | feat(day-01): add production pipeline logic and schema validation -->
