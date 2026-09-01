@@ -61,3 +61,5 @@ request -> router -> retriever -> generator -> verifier -> response
 <!-- Revision 9 | 2026-09-01 | refactor(day-01): optimize error handling and configuration defaults (iteration 9) -->
 
 <!-- Revision 10 | 2026-09-01 | chore(day-01): update evaluation cases and metadata manifest (iteration 10) -->
+
+<!-- Revision 11 | 2026-09-01 | feat(day-01): implement core architecture and module scaffolding (iteration 11) -->
