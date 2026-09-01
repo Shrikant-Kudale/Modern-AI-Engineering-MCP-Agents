@@ -69,3 +69,5 @@ request -> router -> retriever -> generator -> verifier -> response
 <!-- Revision 1 | 2026-09-01 | feat(day-01): implement core architecture and module scaffolding -->
 
 <!-- Revision 2 | 2026-09-01 | feat(day-01): add production pipeline logic and schema validation -->
+
+<!-- Revision 3 | 2026-09-01 | docs(day-01): document system design, trade-offs, and use cases -->
