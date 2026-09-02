@@ -37,3 +37,5 @@ model -> constrained decoder (grammar/schema) -> parser -> Pydantic validation -
 <!-- Revision 1 | 2026-09-02 | feat(day-02): implement core architecture and module scaffolding -->
 
 <!-- Revision 2 | 2026-09-02 | feat(day-02): add production pipeline logic and schema validation -->
+
+<!-- Revision 3 | 2026-09-02 | docs(day-02): document system design, trade-offs, and use cases -->
