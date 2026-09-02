@@ -91,3 +91,5 @@ model -> constrained decoder (grammar/schema) -> parser -> Pydantic validation -
 <!-- Revision 10 | 2026-09-02 | chore(day-02): update evaluation cases and metadata manifest (iteration 10) -->
 
 <!-- Revision 11 | 2026-09-02 | feat(day-02): implement core architecture and module scaffolding (iteration 11) -->
+
+<!-- Revision 12 | 2026-09-02 | feat(day-02): add production pipeline logic and schema validation (iteration 12) -->
