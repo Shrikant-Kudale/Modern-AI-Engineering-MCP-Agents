@@ -33,3 +33,5 @@ model -> constrained decoder (grammar/schema) -> parser -> Pydantic validation -
 
 ## Run
 `python structured_tools.py` and `python grammar_fsm.py`
+
+<!-- Revision 1 | 2026-09-02 | feat(day-02): implement core architecture and module scaffolding -->
