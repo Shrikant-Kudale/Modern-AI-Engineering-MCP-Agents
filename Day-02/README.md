@@ -87,3 +87,5 @@ model -> constrained decoder (grammar/schema) -> parser -> Pydantic validation -
 <!-- Revision 8 | 2026-09-02 | docs(day-02): document system design, trade-offs, and use cases (iteration 8) -->
 
 <!-- Revision 9 | 2026-09-02 | refactor(day-02): optimize error handling and configuration defaults (iteration 9) -->
+
+<!-- Revision 10 | 2026-09-02 | chore(day-02): update evaluation cases and metadata manifest (iteration 10) -->
