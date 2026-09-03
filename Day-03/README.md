@@ -55,3 +55,5 @@ Order context from most stable to most volatile so providers and KV caches can r
 <!-- Revision 10 | 2026-09-03 | chore(day-03): update evaluation cases and metadata manifest (iteration 10) -->
 
 <!-- Revision 11 | 2026-09-03 | feat(day-03): implement core architecture and module scaffolding (iteration 11) -->
+
+<!-- Revision 12 | 2026-09-03 | feat(day-03): add production pipeline logic and schema validation (iteration 12) -->
