@@ -105,3 +105,5 @@ Order context from most stable to most volatile so providers and KV caches can r
 <!-- Revision 8 | 2026-09-03 | docs(day-03): document system design, trade-offs, and use cases (iteration 8) -->
 
 <!-- Revision 9 | 2026-09-03 | refactor(day-03): optimize error handling and configuration defaults (iteration 9) -->
+
+<!-- Revision 10 | 2026-09-03 | chore(day-03): update evaluation cases and metadata manifest (iteration 10) -->
