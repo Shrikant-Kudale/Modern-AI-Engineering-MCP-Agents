@@ -111,3 +111,5 @@ Order context from most stable to most volatile so providers and KV caches can r
 <!-- Revision 11 | 2026-09-03 | feat(day-03): implement core architecture and module scaffolding (iteration 11) -->
 
 <!-- Revision 12 | 2026-09-03 | feat(day-03): add production pipeline logic and schema validation (iteration 12) -->
+
+<!-- Revision 13 | 2026-09-03 | docs(day-03): document system design, trade-offs, and use cases (iteration 13) -->
