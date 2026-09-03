@@ -33,3 +33,5 @@ Order context from most stable to most volatile so providers and KV caches can r
 
 ## Run
 `python context_engine.py`
+
+<!-- Revision 1 | 2026-09-03 | feat(day-03): implement core architecture and module scaffolding -->
