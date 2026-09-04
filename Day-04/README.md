@@ -32,3 +32,5 @@ Smaller chunks raise precision and index size; larger ones raise recall and prom
 `python chunkers.py`
 
 <!-- Revision 1 | 2026-09-04 | feat(day-04): implement core architecture and module scaffolding -->
+
+<!-- Revision 2 | 2026-09-04 | feat(day-04): add production pipeline logic and schema validation -->
