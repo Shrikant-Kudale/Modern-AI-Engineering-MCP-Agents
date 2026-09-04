@@ -98,3 +98,5 @@ Smaller chunks raise precision and index size; larger ones raise recall and prom
 <!-- Revision 10 | 2026-09-04 | chore(day-04): update evaluation cases and metadata manifest (iteration 10) -->
 
 <!-- Revision 11 | 2026-09-04 | feat(day-04): implement core architecture and module scaffolding (iteration 11) -->
+
+<!-- Revision 12 | 2026-09-04 | feat(day-04): add production pipeline logic and schema validation (iteration 12) -->
