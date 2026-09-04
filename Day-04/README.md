@@ -50,3 +50,5 @@ Smaller chunks raise precision and index size; larger ones raise recall and prom
 <!-- Revision 9 | 2026-09-04 | refactor(day-04): optimize error handling and configuration defaults (iteration 9) -->
 
 <!-- Revision 10 | 2026-09-04 | chore(day-04): update evaluation cases and metadata manifest (iteration 10) -->
+
+<!-- Revision 11 | 2026-09-04 | feat(day-04): implement core architecture and module scaffolding (iteration 11) -->
