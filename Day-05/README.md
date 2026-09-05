@@ -32,3 +32,5 @@
 
 ## Run
 `python vector_index.py`
+
+<!-- Revision 1 | 2026-09-05 | feat(day-05): implement core architecture and module scaffolding -->
