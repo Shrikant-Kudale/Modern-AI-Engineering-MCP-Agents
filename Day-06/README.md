@@ -74,3 +74,5 @@ The dense encoder here is a hashed character-trigram stand-in; inject a real emb
 <!-- Revision 8 | 2026-09-06 | docs(day-06): document system design, trade-offs, and use cases (iteration 8) -->
 
 <!-- Revision 9 | 2026-09-06 | refactor(day-06): optimize error handling and configuration defaults (iteration 9) -->
+
+<!-- Revision 10 | 2026-09-06 | chore(day-06): update evaluation cases and metadata manifest (iteration 10) -->
