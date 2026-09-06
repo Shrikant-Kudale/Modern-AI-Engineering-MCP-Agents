@@ -32,3 +32,5 @@ The dense encoder here is a hashed character-trigram stand-in; inject a real emb
 
 ## Run
 `python hybrid_search.py`
+
+<!-- Revision 1 | 2026-09-06 | feat(day-06): implement core architecture and module scaffolding -->
