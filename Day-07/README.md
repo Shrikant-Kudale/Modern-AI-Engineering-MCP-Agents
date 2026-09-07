@@ -35,3 +35,5 @@ Each transform adds a model call and extra retrievals. Run variants in parallel 
 <!-- Revision 1 | 2026-09-07 | feat(day-07): implement core architecture and module scaffolding -->
 
 <!-- Revision 2 | 2026-09-07 | feat(day-07): add production pipeline logic and schema validation -->
+
+<!-- Revision 3 | 2026-09-07 | docs(day-07): document system design, trade-offs, and use cases -->
