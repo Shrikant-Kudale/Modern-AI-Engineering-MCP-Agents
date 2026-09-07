@@ -67,3 +67,5 @@ Each transform adds a model call and extra retrievals. Run variants in parallel 
 <!-- Revision 3 | 2026-09-07 | docs(day-07): document system design, trade-offs, and use cases -->
 
 <!-- Revision 4 | 2026-09-07 | refactor(day-07): optimize error handling and configuration defaults -->
+
+<!-- Revision 5 | 2026-09-07 | chore(day-07): update evaluation cases and metadata manifest -->
