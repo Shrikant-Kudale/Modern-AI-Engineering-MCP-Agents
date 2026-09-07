@@ -33,3 +33,5 @@ Each transform adds a model call and extra retrievals. Run variants in parallel 
 `python query_transforms.py`
 
 <!-- Revision 1 | 2026-09-07 | feat(day-07): implement core architecture and module scaffolding -->
+
+<!-- Revision 2 | 2026-09-07 | feat(day-07): add production pipeline logic and schema validation -->
