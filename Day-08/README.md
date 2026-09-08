@@ -100,3 +100,5 @@ Grading and verification add latency and cost but reduce unsupported answers. St
 <!-- Revision 8 | 2026-09-08 | docs(day-08): document system design, trade-offs, and use cases (iteration 8) -->
 
 <!-- Revision 9 | 2026-09-08 | refactor(day-08): optimize error handling and configuration defaults (iteration 9) -->
+
+<!-- Revision 10 | 2026-09-08 | chore(day-08): update evaluation cases and metadata manifest (iteration 10) -->
