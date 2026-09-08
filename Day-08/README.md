@@ -30,3 +30,5 @@ Grading and verification add latency and cost but reduce unsupported answers. St
 `python crag.py`
 
 <!-- Revision 1 | 2026-09-08 | feat(day-08): implement core architecture and module scaffolding -->
+
+<!-- Revision 2 | 2026-09-08 | feat(day-08): add production pipeline logic and schema validation -->
