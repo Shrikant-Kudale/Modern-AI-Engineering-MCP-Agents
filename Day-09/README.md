@@ -49,3 +49,5 @@ Graph construction costs far more than vector indexing and needs maintenance. It
 <!-- Revision 10 | 2026-09-09 | chore(day-09): update evaluation cases and metadata manifest (iteration 10) -->
 
 <!-- Revision 11 | 2026-09-09 | feat(day-09): implement core architecture and module scaffolding (iteration 11) -->
+
+<!-- Revision 12 | 2026-09-09 | feat(day-09): add production pipeline logic and schema validation (iteration 12) -->
