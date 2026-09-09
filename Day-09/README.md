@@ -29,3 +29,5 @@ Graph construction costs far more than vector indexing and needs maintenance. It
 `python graphrag.py`
 
 <!-- Revision 1 | 2026-09-09 | feat(day-09): implement core architecture and module scaffolding -->
+
+<!-- Revision 2 | 2026-09-09 | feat(day-09): add production pipeline logic and schema validation -->
