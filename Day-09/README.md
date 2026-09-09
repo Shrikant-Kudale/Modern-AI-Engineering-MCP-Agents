@@ -51,3 +51,5 @@ Graph construction costs far more than vector indexing and needs maintenance. It
 <!-- Revision 11 | 2026-09-09 | feat(day-09): implement core architecture and module scaffolding (iteration 11) -->
 
 <!-- Revision 12 | 2026-09-09 | feat(day-09): add production pipeline logic and schema validation (iteration 12) -->
+
+<!-- Revision 13 | 2026-09-09 | docs(day-09): document system design, trade-offs, and use cases (iteration 13) -->
