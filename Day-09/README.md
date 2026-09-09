@@ -45,3 +45,5 @@ Graph construction costs far more than vector indexing and needs maintenance. It
 <!-- Revision 8 | 2026-09-09 | docs(day-09): document system design, trade-offs, and use cases (iteration 8) -->
 
 <!-- Revision 9 | 2026-09-09 | refactor(day-09): optimize error handling and configuration defaults (iteration 9) -->
+
+<!-- Revision 10 | 2026-09-09 | chore(day-09): update evaluation cases and metadata manifest (iteration 10) -->
