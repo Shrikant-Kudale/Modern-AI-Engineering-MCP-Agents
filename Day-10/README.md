@@ -46,3 +46,5 @@ PDF -> page images -> patch embeddings (multi-vector) --+
 <!-- Revision 6 | 2026-09-10 | feat(day-10): implement core architecture and module scaffolding (iteration 6) -->
 
 <!-- Revision 7 | 2026-09-10 | feat(day-10): add production pipeline logic and schema validation (iteration 7) -->
+
+<!-- Revision 8 | 2026-09-10 | docs(day-10): document system design, trade-offs, and use cases (iteration 8) -->
