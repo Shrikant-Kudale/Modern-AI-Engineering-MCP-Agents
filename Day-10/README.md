@@ -88,3 +88,5 @@ PDF -> page images -> patch embeddings (multi-vector) --+
 <!-- Revision 4 | 2026-09-10 | refactor(day-10): optimize error handling and configuration defaults -->
 
 <!-- Revision 5 | 2026-09-10 | chore(day-10): update evaluation cases and metadata manifest -->
+
+<!-- Revision 6 | 2026-09-10 | feat(day-10): implement core architecture and module scaffolding (iteration 6) -->
