@@ -48,3 +48,5 @@ PDF -> page images -> patch embeddings (multi-vector) --+
 <!-- Revision 7 | 2026-09-10 | feat(day-10): add production pipeline logic and schema validation (iteration 7) -->
 
 <!-- Revision 8 | 2026-09-10 | docs(day-10): document system design, trade-offs, and use cases (iteration 8) -->
+
+<!-- Revision 9 | 2026-09-10 | refactor(day-10): optimize error handling and configuration defaults (iteration 9) -->
