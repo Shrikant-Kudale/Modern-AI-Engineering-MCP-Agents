@@ -76,3 +76,5 @@ PDF -> page images -> patch embeddings (multi-vector) --+
 <!-- Revision 10 | 2026-09-10 | chore(day-10): update evaluation cases and metadata manifest (iteration 10) -->
 
 <!-- Revision 11 | 2026-09-10 | feat(day-10): implement core architecture and module scaffolding (iteration 11) -->
+
+<!-- Revision 12 | 2026-09-10 | feat(day-10): add production pipeline logic and schema validation (iteration 12) -->
