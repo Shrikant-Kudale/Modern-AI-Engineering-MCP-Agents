@@ -32,3 +32,5 @@ PDF -> page images -> patch embeddings (multi-vector) --+
 
 ## Run
 `python multimodal_rag.py`
+
+<!-- Revision 1 | 2026-09-10 | feat(day-10): implement core architecture and module scaffolding -->
