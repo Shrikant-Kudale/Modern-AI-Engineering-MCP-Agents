@@ -78,3 +78,5 @@ Statelessness simplifies scaling but adds metadata to every request and moves cr
 <!-- Revision 6 | 2026-09-11 | feat(day-11): implement core architecture and module scaffolding (iteration 6) -->
 
 <!-- Revision 7 | 2026-09-11 | feat(day-11): add production pipeline logic and schema validation (iteration 7) -->
+
+<!-- Revision 8 | 2026-09-11 | docs(day-11): document system design, trade-offs, and use cases (iteration 8) -->
