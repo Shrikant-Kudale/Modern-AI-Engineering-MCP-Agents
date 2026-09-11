@@ -106,3 +106,5 @@ Statelessness simplifies scaling but adds metadata to every request and moves cr
 <!-- Revision 8 | 2026-09-11 | docs(day-11): document system design, trade-offs, and use cases (iteration 8) -->
 
 <!-- Revision 9 | 2026-09-11 | refactor(day-11): optimize error handling and configuration defaults (iteration 9) -->
+
+<!-- Revision 10 | 2026-09-11 | chore(day-11): update evaluation cases and metadata manifest (iteration 10) -->
