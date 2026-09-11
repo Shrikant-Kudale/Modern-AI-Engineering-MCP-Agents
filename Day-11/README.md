@@ -40,3 +40,5 @@ Statelessness simplifies scaling but adds metadata to every request and moves cr
 `uvicorn demo_server:app --port 8000` then `python mcp_client.py`
 
 <!-- Revision 1 | 2026-09-11 | feat(day-11): implement core architecture and module scaffolding -->
+
+<!-- Revision 2 | 2026-09-11 | feat(day-11): add production pipeline logic and schema validation -->
