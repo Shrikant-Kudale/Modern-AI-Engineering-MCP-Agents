@@ -66,3 +66,5 @@ Longer TTLs reduce load but serve stale data. Rich tools reduce round trips but 
 <!-- Revision 1 | 2026-09-12 | feat(day-12): implement core architecture and module scaffolding -->
 
 <!-- Revision 2 | 2026-09-12 | feat(day-12): add production pipeline logic and schema validation -->
+
+<!-- Revision 3 | 2026-09-12 | docs(day-12): document system design, trade-offs, and use cases -->
