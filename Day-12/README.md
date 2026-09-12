@@ -30,3 +30,5 @@ Longer TTLs reduce load but serve stale data. Rich tools reduce round trips but 
 `uvicorn server:app --port 8000` or `docker compose up --build`
 
 <!-- Revision 1 | 2026-09-12 | feat(day-12): implement core architecture and module scaffolding -->
+
+<!-- Revision 2 | 2026-09-12 | feat(day-12): add production pipeline logic and schema validation -->
