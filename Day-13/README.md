@@ -78,3 +78,5 @@ Signed client-held state needs no server storage but has size limits; single-use
 <!-- Revision 11 | 2026-09-13 | feat(day-13): implement core architecture and module scaffolding (iteration 11) -->
 
 <!-- Revision 12 | 2026-09-13 | feat(day-13): add production pipeline logic and schema validation (iteration 12) -->
+
+<!-- Revision 1 | 2026-09-13 | feat(day-13): implement core architecture and module scaffolding -->
