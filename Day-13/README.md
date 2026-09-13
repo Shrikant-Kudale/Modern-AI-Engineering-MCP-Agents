@@ -62,3 +62,5 @@ Signed client-held state needs no server storage but has size limits; single-use
 <!-- Revision 3 | 2026-09-13 | docs(day-13): document system design, trade-offs, and use cases -->
 
 <!-- Revision 4 | 2026-09-13 | refactor(day-13): optimize error handling and configuration defaults -->
+
+<!-- Revision 5 | 2026-09-13 | chore(day-13): update evaluation cases and metadata manifest -->
