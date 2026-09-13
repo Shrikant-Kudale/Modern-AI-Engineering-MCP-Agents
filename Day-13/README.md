@@ -30,3 +30,5 @@ Signed client-held state needs no server storage but has size limits; single-use
 
 ## Run
 `MRTR_SECRET=<32+ random chars> uvicorn tasks_server:app --port 8000` then `python mrtr_client.py`
+
+<!-- Revision 1 | 2026-09-13 | feat(day-13): implement core architecture and module scaffolding -->
