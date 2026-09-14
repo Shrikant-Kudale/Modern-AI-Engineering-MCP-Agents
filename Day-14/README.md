@@ -41,3 +41,5 @@ A central gateway gives consistent policy at the price of one more hop and a cri
 <!-- Revision 4 | 2026-09-14 | refactor(day-14): optimize error handling and configuration defaults -->
 
 <!-- Revision 5 | 2026-09-14 | chore(day-14): update evaluation cases and metadata manifest -->
+
+<!-- Revision 6 | 2026-09-14 | feat(day-14): implement core architecture and module scaffolding (iteration 6) -->
