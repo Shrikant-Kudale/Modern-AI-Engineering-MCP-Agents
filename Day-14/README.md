@@ -33,3 +33,5 @@ A central gateway gives consistent policy at the price of one more hop and a cri
 `GATEWAY_PUBLIC_KEY_FILE=pub.pem uvicorn gateway:app --port 8100`
 
 <!-- Revision 1 | 2026-09-14 | feat(day-14): implement core architecture and module scaffolding -->
+
+<!-- Revision 2 | 2026-09-14 | feat(day-14): add production pipeline logic and schema validation -->
