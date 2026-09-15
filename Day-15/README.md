@@ -54,3 +54,5 @@ All three are deterministic loops around a nondeterministic model. The model ret
 <!-- Revision 1 | 2026-09-15 | feat(day-15): implement core architecture and module scaffolding -->
 
 <!-- Revision 2 | 2026-09-15 | feat(day-15): add production pipeline logic and schema validation -->
+
+<!-- Revision 3 | 2026-09-15 | docs(day-15): document system design, trade-offs, and use cases -->
