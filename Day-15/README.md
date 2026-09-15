@@ -30,3 +30,5 @@ All three are deterministic loops around a nondeterministic model. The model ret
 
 ## Run
 `python agents.py`
+
+<!-- Revision 1 | 2026-09-15 | feat(day-15): implement core architecture and module scaffolding -->
