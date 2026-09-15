@@ -58,3 +58,5 @@ All three are deterministic loops around a nondeterministic model. The model ret
 <!-- Revision 3 | 2026-09-15 | docs(day-15): document system design, trade-offs, and use cases -->
 
 <!-- Revision 4 | 2026-09-15 | refactor(day-15): optimize error handling and configuration defaults -->
+
+<!-- Revision 5 | 2026-09-15 | chore(day-15): update evaluation cases and metadata manifest -->
