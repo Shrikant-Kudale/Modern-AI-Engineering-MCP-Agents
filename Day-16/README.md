@@ -29,3 +29,5 @@ Checkpoint-per-node gives recovery and audit at the cost of storage and write la
 
 ## Run
 `python state_graph.py`
+
+<!-- Revision 1 | 2026-09-16 | feat(day-16): implement core architecture and module scaffolding -->
