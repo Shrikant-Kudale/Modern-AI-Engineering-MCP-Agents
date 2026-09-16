@@ -35,3 +35,5 @@ Checkpoint-per-node gives recovery and audit at the cost of storage and write la
 <!-- Revision 2 | 2026-09-16 | feat(day-16): add production pipeline logic and schema validation -->
 
 <!-- Revision 3 | 2026-09-16 | docs(day-16): document system design, trade-offs, and use cases -->
+
+<!-- Revision 4 | 2026-09-16 | refactor(day-16): optimize error handling and configuration defaults -->
