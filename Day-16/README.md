@@ -37,3 +37,5 @@ Checkpoint-per-node gives recovery and audit at the cost of storage and write la
 <!-- Revision 3 | 2026-09-16 | docs(day-16): document system design, trade-offs, and use cases -->
 
 <!-- Revision 4 | 2026-09-16 | refactor(day-16): optimize error handling and configuration defaults -->
+
+<!-- Revision 5 | 2026-09-16 | chore(day-16): update evaluation cases and metadata manifest -->
