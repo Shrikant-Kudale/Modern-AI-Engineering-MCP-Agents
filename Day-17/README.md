@@ -31,3 +31,5 @@ More memory improves continuity but raises prompt cost, privacy exposure and the
 <!-- Revision 2 | 2026-09-17 | feat(day-17): add production pipeline logic and schema validation -->
 
 <!-- Revision 3 | 2026-09-17 | docs(day-17): document system design, trade-offs, and use cases -->
+
+<!-- Revision 4 | 2026-09-17 | refactor(day-17): optimize error handling and configuration defaults -->
