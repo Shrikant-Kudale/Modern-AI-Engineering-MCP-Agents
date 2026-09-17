@@ -37,3 +37,5 @@ More memory improves continuity but raises prompt cost, privacy exposure and the
 <!-- Revision 5 | 2026-09-17 | chore(day-17): update evaluation cases and metadata manifest -->
 
 <!-- Revision 6 | 2026-09-17 | feat(day-17): implement core architecture and module scaffolding (iteration 6) -->
+
+<!-- Revision 7 | 2026-09-17 | feat(day-17): add production pipeline logic and schema validation (iteration 7) -->
