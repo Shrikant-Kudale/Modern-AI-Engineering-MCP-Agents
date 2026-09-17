@@ -45,3 +45,5 @@ More memory improves continuity but raises prompt cost, privacy exposure and the
 <!-- Revision 9 | 2026-09-17 | refactor(day-17): optimize error handling and configuration defaults (iteration 9) -->
 
 <!-- Revision 10 | 2026-09-17 | chore(day-17): update evaluation cases and metadata manifest (iteration 10) -->
+
+<!-- Revision 11 | 2026-09-17 | feat(day-17): implement core architecture and module scaffolding (iteration 11) -->
