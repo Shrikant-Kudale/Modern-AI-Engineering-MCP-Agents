@@ -43,3 +43,5 @@ More memory improves continuity but raises prompt cost, privacy exposure and the
 <!-- Revision 8 | 2026-09-17 | docs(day-17): document system design, trade-offs, and use cases (iteration 8) -->
 
 <!-- Revision 9 | 2026-09-17 | refactor(day-17): optimize error handling and configuration defaults (iteration 9) -->
+
+<!-- Revision 10 | 2026-09-17 | chore(day-17): update evaluation cases and metadata manifest (iteration 10) -->
