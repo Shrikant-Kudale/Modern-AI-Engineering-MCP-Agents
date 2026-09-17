@@ -25,3 +25,5 @@ More memory improves continuity but raises prompt cost, privacy exposure and the
 
 ## Run
 `python memory.py`
+
+<!-- Revision 1 | 2026-09-17 | feat(day-17): implement core architecture and module scaffolding -->
