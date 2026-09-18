@@ -30,3 +30,5 @@ Gates add delay and reviewer load; set thresholds by reversibility and blast rad
 <!-- Revision 1 | 2026-09-18 | feat(day-18): implement core architecture and module scaffolding -->
 
 <!-- Revision 2 | 2026-09-18 | feat(day-18): add production pipeline logic and schema validation -->
+
+<!-- Revision 3 | 2026-09-18 | docs(day-18): document system design, trade-offs, and use cases -->
