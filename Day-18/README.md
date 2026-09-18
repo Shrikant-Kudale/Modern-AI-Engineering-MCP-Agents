@@ -26,3 +26,5 @@ Gates add delay and reviewer load; set thresholds by reversibility and blast rad
 
 ## Run
 `python approvals.py`; `python sandbox.py` requires Docker.
+
+<!-- Revision 1 | 2026-09-18 | feat(day-18): implement core architecture and module scaffolding -->
