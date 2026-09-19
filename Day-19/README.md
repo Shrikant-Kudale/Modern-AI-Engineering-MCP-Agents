@@ -33,3 +33,5 @@ Multi-agent systems multiply tokens and latency. Use them when specialisation or
 <!-- Revision 3 | 2026-09-19 | docs(day-19): document system design, trade-offs, and use cases -->
 
 <!-- Revision 4 | 2026-09-19 | refactor(day-19): optimize error handling and configuration defaults -->
+
+<!-- Revision 5 | 2026-09-19 | chore(day-19): update evaluation cases and metadata manifest -->
