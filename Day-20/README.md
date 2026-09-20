@@ -33,3 +33,5 @@ Delegation preserves autonomy but adds network latency, trust decisions and hard
 <!-- Revision 1 | 2026-09-20 | feat(day-20): implement core architecture and module scaffolding -->
 
 <!-- Revision 2 | 2026-09-20 | feat(day-20): add production pipeline logic and schema validation -->
+
+<!-- Revision 3 | 2026-09-20 | docs(day-20): document system design, trade-offs, and use cases -->
