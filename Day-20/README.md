@@ -37,3 +37,5 @@ Delegation preserves autonomy but adds network latency, trust decisions and hard
 <!-- Revision 3 | 2026-09-20 | docs(day-20): document system design, trade-offs, and use cases -->
 
 <!-- Revision 4 | 2026-09-20 | refactor(day-20): optimize error handling and configuration defaults -->
+
+<!-- Revision 5 | 2026-09-20 | chore(day-20): update evaluation cases and metadata manifest -->
