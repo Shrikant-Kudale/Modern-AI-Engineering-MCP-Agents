@@ -29,3 +29,5 @@ Delegation preserves autonomy but adds network latency, trust decisions and hard
 
 ## Run
 `uvicorn a2a_server:app --port 8200` then `python a2a_client.py`
+
+<!-- Revision 1 | 2026-09-20 | feat(day-20): implement core architecture and module scaffolding -->
