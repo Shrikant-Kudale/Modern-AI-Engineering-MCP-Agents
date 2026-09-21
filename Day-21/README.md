@@ -28,3 +28,5 @@ Lower thresholds raise hit rate and wrong-answer risk. Cheap routing saves money
 
 ## Run
 `python router_cache.py`
+
+<!-- Revision 1 | 2026-09-21 | feat(day-21): implement core architecture and module scaffolding -->
