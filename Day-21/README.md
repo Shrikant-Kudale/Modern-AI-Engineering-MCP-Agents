@@ -48,3 +48,5 @@ Lower thresholds raise hit rate and wrong-answer risk. Cheap routing saves money
 <!-- Revision 9 | 2026-09-21 | refactor(day-21): optimize error handling and configuration defaults (iteration 9) -->
 
 <!-- Revision 10 | 2026-09-21 | chore(day-21): update evaluation cases and metadata manifest (iteration 10) -->
+
+<!-- Revision 11 | 2026-09-21 | feat(day-21): implement core architecture and module scaffolding (iteration 11) -->
