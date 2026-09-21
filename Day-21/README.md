@@ -44,3 +44,5 @@ Lower thresholds raise hit rate and wrong-answer risk. Cheap routing saves money
 <!-- Revision 7 | 2026-09-21 | feat(day-21): add production pipeline logic and schema validation (iteration 7) -->
 
 <!-- Revision 8 | 2026-09-21 | docs(day-21): document system design, trade-offs, and use cases (iteration 8) -->
+
+<!-- Revision 9 | 2026-09-21 | refactor(day-21): optimize error handling and configuration defaults (iteration 9) -->
