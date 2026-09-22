@@ -34,3 +34,5 @@ Quantisation saves memory and can raise throughput, with task-dependent quality 
 <!-- Revision 2 | 2026-09-22 | feat(day-22): add production pipeline logic and schema validation -->
 
 <!-- Revision 3 | 2026-09-22 | docs(day-22): document system design, trade-offs, and use cases -->
+
+<!-- Revision 4 | 2026-09-22 | refactor(day-22): optimize error handling and configuration defaults -->
