@@ -50,3 +50,5 @@ Quantisation saves memory and can raise throughput, with task-dependent quality 
 <!-- Revision 10 | 2026-09-22 | chore(day-22): update evaluation cases and metadata manifest (iteration 10) -->
 
 <!-- Revision 11 | 2026-09-22 | feat(day-22): implement core architecture and module scaffolding (iteration 11) -->
+
+<!-- Revision 12 | 2026-09-22 | feat(day-22): add production pipeline logic and schema validation (iteration 12) -->
