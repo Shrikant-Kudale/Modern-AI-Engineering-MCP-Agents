@@ -28,3 +28,5 @@ Quantisation saves memory and can raise throughput, with task-dependent quality 
 
 ## Run
 `python capacity.py`; `docker compose -f serving.compose.yaml up` (GPU host)
+
+<!-- Revision 1 | 2026-09-22 | feat(day-22): implement core architecture and module scaffolding -->
