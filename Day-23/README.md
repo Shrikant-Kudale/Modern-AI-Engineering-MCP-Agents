@@ -27,3 +27,5 @@ Try prompting and retrieval first; tuning adds a lifecycle to maintain. Merging 
 
 ## Run
 `python distill.py`
+
+<!-- Revision 1 | 2026-09-23 | feat(day-23): implement core architecture and module scaffolding -->
