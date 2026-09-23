@@ -45,3 +45,5 @@ Try prompting and retrieval first; tuning adds a lifecycle to maintain. Merging 
 <!-- Revision 8 | 2026-09-23 | docs(day-23): document system design, trade-offs, and use cases (iteration 8) -->
 
 <!-- Revision 9 | 2026-09-23 | refactor(day-23): optimize error handling and configuration defaults (iteration 9) -->
+
+<!-- Revision 10 | 2026-09-23 | chore(day-23): update evaluation cases and metadata manifest (iteration 10) -->
