@@ -41,3 +41,5 @@ Try prompting and retrieval first; tuning adds a lifecycle to maintain. Merging 
 <!-- Revision 6 | 2026-09-23 | feat(day-23): implement core architecture and module scaffolding (iteration 6) -->
 
 <!-- Revision 7 | 2026-09-23 | feat(day-23): add production pipeline logic and schema validation (iteration 7) -->
+
+<!-- Revision 8 | 2026-09-23 | docs(day-23): document system design, trade-offs, and use cases (iteration 8) -->
