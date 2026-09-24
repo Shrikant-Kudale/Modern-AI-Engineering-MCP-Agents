@@ -45,3 +45,5 @@ Stricter rules raise false positives and user friction; measure both with the da
 <!-- Revision 8 | 2026-09-24 | docs(day-24): document system design, trade-offs, and use cases (iteration 8) -->
 
 <!-- Revision 9 | 2026-09-24 | refactor(day-24): optimize error handling and configuration defaults (iteration 9) -->
+
+<!-- Revision 10 | 2026-09-24 | chore(day-24): update evaluation cases and metadata manifest (iteration 10) -->
