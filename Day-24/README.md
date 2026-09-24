@@ -29,3 +29,5 @@ Stricter rules raise false positives and user friction; measure both with the da
 `python guardrails.py`
 
 <!-- Revision 1 | 2026-09-24 | feat(day-24): implement core architecture and module scaffolding -->
+
+<!-- Revision 2 | 2026-09-24 | feat(day-24): add production pipeline logic and schema validation -->
