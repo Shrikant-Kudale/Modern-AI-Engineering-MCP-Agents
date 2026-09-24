@@ -37,3 +37,5 @@ Stricter rules raise false positives and user friction; measure both with the da
 <!-- Revision 4 | 2026-09-24 | refactor(day-24): optimize error handling and configuration defaults -->
 
 <!-- Revision 5 | 2026-09-24 | chore(day-24): update evaluation cases and metadata manifest -->
+
+<!-- Revision 6 | 2026-09-24 | feat(day-24): implement core architecture and module scaffolding (iteration 6) -->
