@@ -41,3 +41,5 @@ Stricter rules raise false positives and user friction; measure both with the da
 <!-- Revision 6 | 2026-09-24 | feat(day-24): implement core architecture and module scaffolding (iteration 6) -->
 
 <!-- Revision 7 | 2026-09-24 | feat(day-24): add production pipeline logic and schema validation (iteration 7) -->
+
+<!-- Revision 8 | 2026-09-24 | docs(day-24): document system design, trade-offs, and use cases (iteration 8) -->
