@@ -39,3 +39,5 @@ LLM judges cover nuance but cost money and drift. Lexical checks are cheap, stab
 <!-- Revision 6 | 2026-09-25 | feat(day-25): implement core architecture and module scaffolding (iteration 6) -->
 
 <!-- Revision 7 | 2026-09-25 | feat(day-25): add production pipeline logic and schema validation (iteration 7) -->
+
+<!-- Revision 8 | 2026-09-25 | docs(day-25): document system design, trade-offs, and use cases (iteration 8) -->
