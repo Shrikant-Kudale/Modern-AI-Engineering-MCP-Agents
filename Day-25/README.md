@@ -25,3 +25,5 @@ LLM judges cover nuance but cost money and drift. Lexical checks are cheap, stab
 
 ## Run
 `python eval_harness.py` (exit code 1 when a threshold fails)
+
+<!-- Revision 1 | 2026-09-25 | feat(day-25): implement core architecture and module scaffolding -->
