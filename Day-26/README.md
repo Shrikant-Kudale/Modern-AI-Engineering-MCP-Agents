@@ -36,3 +36,5 @@ Full tracing aids debugging but costs storage; sample successes and keep errors.
 <!-- Revision 3 | 2026-09-26 | docs(day-26): document system design, trade-offs, and use cases -->
 
 <!-- Revision 4 | 2026-09-26 | refactor(day-26): optimize error handling and configuration defaults -->
+
+<!-- Revision 5 | 2026-09-26 | chore(day-26): update evaluation cases and metadata manifest -->
