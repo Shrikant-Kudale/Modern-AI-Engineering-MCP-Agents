@@ -42,3 +42,5 @@ Full tracing aids debugging but costs storage; sample successes and keep errors.
 <!-- Revision 6 | 2026-09-26 | feat(day-26): implement core architecture and module scaffolding (iteration 6) -->
 
 <!-- Revision 7 | 2026-09-26 | feat(day-26): add production pipeline logic and schema validation (iteration 7) -->
+
+<!-- Revision 8 | 2026-09-26 | docs(day-26): document system design, trade-offs, and use cases (iteration 8) -->
