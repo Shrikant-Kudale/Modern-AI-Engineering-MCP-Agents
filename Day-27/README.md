@@ -36,3 +36,5 @@ A five-day prototype proves feasibility, not reliability or adoption.
 <!-- Revision 3 | 2026-09-27 | docs(day-27): document system design, trade-offs, and use cases -->
 
 <!-- Revision 4 | 2026-09-27 | refactor(day-27): optimize error handling and configuration defaults -->
+
+<!-- Revision 5 | 2026-09-27 | chore(day-27): update evaluation cases and metadata manifest -->
