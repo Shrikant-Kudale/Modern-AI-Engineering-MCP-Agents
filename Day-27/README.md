@@ -52,3 +52,5 @@ A five-day prototype proves feasibility, not reliability or adoption.
 <!-- Revision 11 | 2026-09-27 | feat(day-27): implement core architecture and module scaffolding (iteration 11) -->
 
 <!-- Revision 12 | 2026-09-27 | feat(day-27): add production pipeline logic and schema validation (iteration 12) -->
+
+<!-- Revision 13 | 2026-09-27 | docs(day-27): document system design, trade-offs, and use cases (iteration 13) -->
