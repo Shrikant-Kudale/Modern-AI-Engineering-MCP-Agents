@@ -28,3 +28,5 @@ A five-day prototype proves feasibility, not reliability or adoption.
 
 ## Run
 `python scoping.py`
+
+<!-- Revision 1 | 2026-09-27 | feat(day-27): implement core architecture and module scaffolding -->
