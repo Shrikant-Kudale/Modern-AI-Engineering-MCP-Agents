@@ -34,3 +34,5 @@ Shadow mode delays benefit but yields evidence without risk. Replicas protect pr
 <!-- Revision 3 | 2026-09-28 | docs(day-28): document system design, trade-offs, and use cases -->
 
 <!-- Revision 4 | 2026-09-28 | refactor(day-28): optimize error handling and configuration defaults -->
+
+<!-- Revision 5 | 2026-09-28 | chore(day-28): update evaluation cases and metadata manifest -->
