@@ -26,3 +26,5 @@ Shadow mode delays benefit but yields evidence without risk. Replicas protect pr
 
 ## Run
 `python legacy_server.py` for a demo, or `uvicorn legacy_server:app --port 8001`
+
+<!-- Revision 1 | 2026-09-28 | feat(day-28): implement core architecture and module scaffolding -->
