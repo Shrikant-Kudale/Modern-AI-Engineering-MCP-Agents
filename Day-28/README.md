@@ -32,3 +32,5 @@ Shadow mode delays benefit but yields evidence without risk. Replicas protect pr
 <!-- Revision 2 | 2026-09-28 | feat(day-28): add production pipeline logic and schema validation -->
 
 <!-- Revision 3 | 2026-09-28 | docs(day-28): document system design, trade-offs, and use cases -->
+
+<!-- Revision 4 | 2026-09-28 | refactor(day-28): optimize error handling and configuration defaults -->
