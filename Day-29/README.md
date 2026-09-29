@@ -43,3 +43,5 @@ More fallbacks raise availability and testing surface; quality differs by tier.
 <!-- Revision 6 | 2026-09-29 | feat(day-29): implement core architecture and module scaffolding (iteration 6) -->
 
 <!-- Revision 7 | 2026-09-29 | feat(day-29): add production pipeline logic and schema validation (iteration 7) -->
+
+<!-- Revision 8 | 2026-09-29 | docs(day-29): document system design, trade-offs, and use cases (iteration 8) -->
