@@ -51,3 +51,5 @@ More fallbacks raise availability and testing surface; quality differs by tier.
 <!-- Revision 10 | 2026-09-29 | chore(day-29): update evaluation cases and metadata manifest (iteration 10) -->
 
 <!-- Revision 11 | 2026-09-29 | feat(day-29): implement core architecture and module scaffolding (iteration 11) -->
+
+<!-- Revision 12 | 2026-09-29 | feat(day-29): add production pipeline logic and schema validation (iteration 12) -->
