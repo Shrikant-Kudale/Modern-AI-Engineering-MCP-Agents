@@ -35,3 +35,5 @@ More fallbacks raise availability and testing surface; quality differs by tier.
 <!-- Revision 2 | 2026-09-29 | feat(day-29): add production pipeline logic and schema validation -->
 
 <!-- Revision 3 | 2026-09-29 | docs(day-29): document system design, trade-offs, and use cases -->
+
+<!-- Revision 4 | 2026-09-29 | refactor(day-29): optimize error handling and configuration defaults -->
