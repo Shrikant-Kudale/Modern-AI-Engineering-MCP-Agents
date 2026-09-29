@@ -29,3 +29,5 @@ More fallbacks raise availability and testing surface; quality differs by tier.
 
 ## Run
 `python hardening.py`
+
+<!-- Revision 1 | 2026-09-29 | feat(day-29): implement core architecture and module scaffolding -->
