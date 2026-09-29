@@ -47,3 +47,5 @@ More fallbacks raise availability and testing surface; quality differs by tier.
 <!-- Revision 8 | 2026-09-29 | docs(day-29): document system design, trade-offs, and use cases (iteration 8) -->
 
 <!-- Revision 9 | 2026-09-29 | refactor(day-29): optimize error handling and configuration defaults (iteration 9) -->
+
+<!-- Revision 10 | 2026-09-29 | chore(day-29): update evaluation cases and metadata manifest (iteration 10) -->
