@@ -27,3 +27,5 @@ A deterministic planner is testable but narrow; a model planner is flexible and 
 
 ## Run
 `uvicorn app:app --port 8400`, `python eval_suite.py`
+
+<!-- Revision 1 | 2026-09-30 | feat(day-30): implement core architecture and module scaffolding -->
