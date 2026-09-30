@@ -41,3 +41,5 @@ A deterministic planner is testable but narrow; a model planner is flexible and 
 <!-- Revision 6 | 2026-09-30 | feat(day-30): implement core architecture and module scaffolding (iteration 6) -->
 
 <!-- Revision 7 | 2026-09-30 | feat(day-30): add production pipeline logic and schema validation (iteration 7) -->
+
+<!-- Revision 8 | 2026-09-30 | docs(day-30): document system design, trade-offs, and use cases (iteration 8) -->
