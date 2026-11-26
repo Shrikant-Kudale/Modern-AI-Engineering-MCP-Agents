@@ -1,0 +1,8 @@
+{
+  "note": "Illustrative numbers. Replace with your provider's current price list and measured latency.",
+  "tiers": {
+    "small": {"input_per_mtok": 0.2, "cached_per_mtok": 0.02, "output_per_mtok": 0.8, "ttft_ms": 250, "tokens_per_second": 180},
+    "large": {"input_per_mtok": 3.0, "cached_per_mtok": 0.3, "output_per_mtok": 15.0, "ttft_ms": 800, "tokens_per_second": 70}
+  },
+  "budget": {"max_cost_usd": 0.02, "max_latency_ms": 6000}
+}

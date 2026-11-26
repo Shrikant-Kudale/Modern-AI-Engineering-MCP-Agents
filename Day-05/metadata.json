@@ -1,0 +1,26 @@
+{
+  "day": 5,
+  "curriculum_date": "2026-09-05",
+  "topic": "Embeddings, Vector Databases & HNSW/PQ Internals",
+  "commit_groups": [
+    {
+      "message": "docs(day-05): add guide to Embeddings, Vector Databases & HNSW/PQ Internals",
+      "files": [
+        "README.md",
+        "metadata.json"
+      ]
+    },
+    {
+      "message": "feat(day-05): add HNSW, PQ and MaxSim",
+      "files": [
+        "vector_index.py"
+      ]
+    },
+    {
+      "message": "chore(day-05): add index profiles",
+      "files": [
+        "index_profiles.yaml"
+      ]
+    }
+  ]
+}

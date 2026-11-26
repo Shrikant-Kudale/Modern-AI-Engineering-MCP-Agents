@@ -1,0 +1,6 @@
+thresholds:
+  context_precision: 0.7
+  context_recall: 0.8
+  faithfulness: 0.85
+  answer_relevance: 0.5
+  tool_accuracy: 0.9

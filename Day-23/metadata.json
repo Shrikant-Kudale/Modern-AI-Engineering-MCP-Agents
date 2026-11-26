@@ -1,0 +1,27 @@
+{
+  "day": 23,
+  "curriculum_date": "2026-09-23",
+  "topic": "Fine-Tuning & Alignment: LoRA, QLoRA, DPO, Distillation",
+  "commit_groups": [
+    {
+      "message": "docs(day-23): add guide to Fine-Tuning & Alignment: LoRA, QLoRA, DPO, Distillation",
+      "files": [
+        "README.md",
+        "metadata.json"
+      ]
+    },
+    {
+      "message": "feat(day-23): add distillation and DPO utilities",
+      "files": [
+        "distill.py"
+      ]
+    },
+    {
+      "message": "chore(day-23): add adapter config and seed data",
+      "files": [
+        "adapter.yaml",
+        "seed_tasks.jsonl"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+# Day 21 — Model Routing, Speculative Decoding & Semantic Caching
+
+## Architecture
+```
+query -> semantic cache --hit--> answer
+           \--miss--> complexity router -> small SLM | frontier model -> cache
+```
+
+## Algorithm breakdown
+- **Router:** transparent features (length, reasoning cues, code) give a score. Train a classifier once you have labelled outcomes.
+- **Semantic cache:** cosine similarity above a threshold, scoped by tenant and model version, with TTL. Numbers must match exactly, because "refund 10" and "refund 1000" embed closely.
+- **Speculative decoding:** a draft model proposes k tokens and the target verifies them in one pass. With acceptance probability a, expected tokens per target pass = (1 - a^(k+1)) / (1 - a). It speeds decoding without changing the target distribution when verification is exact.
+
+The cache here is in memory; use a vector-capable store such as Redis for multiple replicas.
+
+## Illustrative enterprise & FDE scenarios
+- **Support deflection:** repeated FAQs served from cache.
+- **FDE cost review:** route by complexity and show quality per tier.
+
+## Trade-offs
+Lower thresholds raise hit rate and wrong-answer risk. Cheap routing saves money until misroutes cause retries.
+
+## Failure modes and mitigations
+- False hits: guard numbers, tune on labelled pairs.
+- Cross-tenant leakage: tenant in the key.
+- Stale answers: TTL and invalidation on source change.
+- Personalised answers: do not cache.
+
+## Run
+`python router_cache.py`

@@ -1,0 +1,4 @@
+profiles:
+  high_recall: {m: 32, ef_construction: 400, ef_search: 200, quantization: none}
+  balanced: {m: 16, ef_construction: 200, ef_search: 64, quantization: none}
+  memory_saver: {m: 16, ef_construction: 200, ef_search: 128, quantization: {type: pq, subvectors: 96, centroids: 256, rescore: true}}

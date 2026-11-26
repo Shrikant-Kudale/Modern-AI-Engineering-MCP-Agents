@@ -1,0 +1,27 @@
+# Day 17 — Agent Memory Systems
+
+| Memory | Holds | Implementation here |
+|---|---|---|
+| Short-term | recent turns | token-bounded window |
+| Episodic | past events | similarity + recency recall |
+| Semantic | facts about entities | triple store with supersession |
+| Procedural | how to do tasks | versioned skills scored by outcomes |
+
+## Algorithm breakdown
+Episodic score = `0.7*similarity + 0.3*0.5^(age/half_life)`. New facts replace older values for the same entity and attribute, keeping history. A skill revision is promoted only when its smoothed success rate beats the active one.
+
+## Illustrative enterprise & FDE scenarios
+- **Account support:** remembers that a customer prefers email and what failed last time.
+- **Ops runbooks:** a better remediation procedure is promoted from observed outcomes.
+
+## Trade-offs
+More memory improves continuity but raises prompt cost, privacy exposure and the chance of stale recall.
+
+## Failure modes and mitigations
+- Memory poisoning: record provenance; require review for procedural changes.
+- Cross-user leakage: partition every store by user and tenant.
+- Right to erasure: support delete by subject.
+- Stale facts: timestamps and supersession.
+
+## Run
+`python memory.py`

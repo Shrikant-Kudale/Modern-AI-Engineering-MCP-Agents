@@ -1,0 +1,27 @@
+{
+  "day": 25,
+  "curriculum_date": "2026-09-25",
+  "topic": "RAG & Agent Evaluation",
+  "commit_groups": [
+    {
+      "message": "docs(day-25): add guide to RAG & Agent Evaluation",
+      "files": [
+        "README.md",
+        "metadata.json"
+      ]
+    },
+    {
+      "message": "feat(day-25): add evaluation harness",
+      "files": [
+        "eval_harness.py"
+      ]
+    },
+    {
+      "message": "chore(day-25): add golden dataset and thresholds",
+      "files": [
+        "eval.yaml",
+        "golden.jsonl"
+      ]
+    }
+  ]
+}

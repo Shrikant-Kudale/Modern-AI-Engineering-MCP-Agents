@@ -1,0 +1,31 @@
+# Day 29 — FDE: Production Hardening, FinOps & Handover
+
+## Architecture
+```
+request -> rate limit -> primary -> secondary -> cached/static answer -> human queue
+              all paths -> usage ledger -> unit economics -> alerts
+```
+
+## Design breakdown
+- Token bucket per tenant; this one is per process (use a shared store for replicas).
+- Fallback tiers with circuit breakers and explicit degraded-mode labelling.
+- Unit economics: cost per resolved case, not per call.
+- SLO error budget: allowed failures = `(1 - target) x requests`.
+
+Handover material is in `RUNBOOK.md` and `sla.yaml`.
+
+## Illustrative enterprise & FDE scenarios
+- **Provider outage:** traffic moves to the secondary and users see a degraded notice.
+- **Finance review:** a ledger ties spend to resolved tickets per business unit.
+
+## Trade-offs
+More fallbacks raise availability and testing surface; quality differs by tier.
+
+## Failure modes and mitigations
+- Retry storms: bounded retries with jitter.
+- Silent degradation: alert on fallback share.
+- Runaway spend: per-tenant daily caps.
+- Knowledge walks out: customer team runs the drill before handover.
+
+## Run
+`python hardening.py`

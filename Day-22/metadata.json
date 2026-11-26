@@ -1,0 +1,26 @@
+{
+  "day": 22,
+  "curriculum_date": "2026-09-22",
+  "topic": "Inference Optimization: Quantization, vLLM, KV Cache, Edge SLMs",
+  "commit_groups": [
+    {
+      "message": "docs(day-22): add guide to Inference Optimization: Quantization, vLLM, KV Cache, Edge SLMs",
+      "files": [
+        "README.md",
+        "metadata.json"
+      ]
+    },
+    {
+      "message": "feat(day-22): add capacity planner",
+      "files": [
+        "capacity.py"
+      ]
+    },
+    {
+      "message": "chore(day-22): add serving configuration",
+      "files": [
+        "serving.compose.yaml"
+      ]
+    }
+  ]
+}

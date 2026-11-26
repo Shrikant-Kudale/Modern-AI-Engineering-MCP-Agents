@@ -1,0 +1,6 @@
+{
+  "hyde": "Write a short passage that would answer: {q}",
+  "step_back": "State the broader question behind: {q}",
+  "multi_query": "Return a JSON array of {n} paraphrases of: {q}",
+  "decompose": "Return a JSON array of at most {n} sub-questions needed to answer: {q}"
+}

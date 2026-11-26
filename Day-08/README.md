@@ -1,0 +1,30 @@
+# Day 08 — Corrective RAG, Self-RAG & Citation Grounding
+
+## Architecture
+```
+retrieve -> grade --correct----> generate -> verify claims -> answer
+                 --ambiguous--> retrieve + fallback ----^
+                 --incorrect--> fallback only ----------^
+```
+
+## Algorithm breakdown
+- **CRAG** grades retrieval and takes corrective action before generating.
+- **Self-RAG** trains a model to emit reflection tokens deciding when to retrieve and whether output is supported; here the same checks are explicit code.
+- **Claim verification:** split into sentences; each needs a citation whose passage supports it. Unsupported claims are removed. No claims left means abstain.
+
+The lexical support score is a transparent baseline. Replace it with an NLI model or judge, and calibrate thresholds.
+
+## Illustrative enterprise & FDE scenarios
+- **Clinical operations SOPs:** abstaining is preferred to guessing.
+- **Bank support:** the fallback is restricted to an approved internal source.
+
+## Trade-offs
+Grading and verification add latency and cost but reduce unsupported answers. Strict thresholds raise abstention rate; track both.
+
+## Failure modes and mitigations
+- Citation present but irrelevant: verify content, not just the marker.
+- Fallback injects hostile text: treat it as untrusted and scan it (Day 24).
+- Negation passes lexical checks: use entailment for high-risk domains.
+
+## Run
+`python crag.py`

@@ -1,0 +1,28 @@
+{
+  "day": 20,
+  "curriculum_date": "2026-09-20",
+  "topic": "Agent2Agent (A2A v1.0) Interoperability",
+  "commit_groups": [
+    {
+      "message": "docs(day-20): add guide to Agent2Agent (A2A v1.0) Interoperability",
+      "files": [
+        "README.md",
+        "metadata.json"
+      ]
+    },
+    {
+      "message": "feat(day-20): add signed card, server and client",
+      "files": [
+        "a2a_client.py",
+        "a2a_server.py",
+        "card_signing.py"
+      ]
+    },
+    {
+      "message": "chore(day-20): add agent card",
+      "files": [
+        "agent_card.json"
+      ]
+    }
+  ]
+}

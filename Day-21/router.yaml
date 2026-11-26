@@ -1,0 +1,2 @@
+router: {threshold: 0.35, tiers: {small: local-slm, frontier: hosted-frontier}}
+semantic_cache: {similarity_threshold: 0.92, ttl_seconds: 3600, scope: [tenant, model_tier], require_numeric_match: true}

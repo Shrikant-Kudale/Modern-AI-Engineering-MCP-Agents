@@ -1,0 +1,14 @@
+{
+  "name": "Compliance Screening Agent",
+  "description": "Screens vendor names against an internal watchlist.",
+  "version": "1.0.0",
+  "supportedInterfaces": [
+    {"url": "http://localhost:8200/a2a", "protocolBinding": "JSONRPC", "protocolVersion": "1.0"}
+  ],
+  "capabilities": {"streaming": false, "pushNotifications": false},
+  "defaultInputModes": ["text/plain"],
+  "defaultOutputModes": ["application/json"],
+  "skills": [
+    {"id": "screen-vendor", "name": "Screen vendor", "description": "Checks a vendor name.", "tags": ["compliance"]}
+  ]
+}

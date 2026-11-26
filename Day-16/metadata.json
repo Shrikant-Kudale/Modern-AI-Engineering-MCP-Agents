@@ -1,0 +1,26 @@
+{
+  "day": 16,
+  "curriculum_date": "2026-09-16",
+  "topic": "Stateful Orchestration with LangGraph-Style State Machines",
+  "commit_groups": [
+    {
+      "message": "docs(day-16): add guide to Stateful Orchestration with LangGraph-Style State Machines",
+      "files": [
+        "README.md",
+        "metadata.json"
+      ]
+    },
+    {
+      "message": "feat(day-16): add state graph with checkpoints",
+      "files": [
+        "state_graph.py"
+      ]
+    },
+    {
+      "message": "chore(day-16): add graph definition",
+      "files": [
+        "graph.yaml"
+      ]
+    }
+  ]
+}

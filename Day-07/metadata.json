@@ -1,0 +1,26 @@
+{
+  "day": 7,
+  "curriculum_date": "2026-09-07",
+  "topic": "Query Transformation: HyDE, Step-Back, Multi-Query, Decomposition",
+  "commit_groups": [
+    {
+      "message": "docs(day-07): add guide to Query Transformation: HyDE, Step-Back, Multi-Query, Decomposition",
+      "files": [
+        "README.md",
+        "metadata.json"
+      ]
+    },
+    {
+      "message": "feat(day-07): add query rewriting pipeline",
+      "files": [
+        "query_transforms.py"
+      ]
+    },
+    {
+      "message": "chore(day-07): add prompt templates",
+      "files": [
+        "prompts.json"
+      ]
+    }
+  ]
+}

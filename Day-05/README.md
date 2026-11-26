@@ -1,0 +1,34 @@
+# Day 05 — Embeddings, Vector Databases & HNSW/PQ Indexing Internals
+
+## Representations
+- **Dense:** one vector per chunk; semantic similarity.
+- **Sparse:** weighted terms; exact identifiers.
+- **ColBERT late interaction:** one vector per token; score = sum over query tokens of the maximum similarity to any document token.
+
+## Algorithm breakdown
+- **HNSW:** a layered proximity graph. Search descends greedily through sparse upper layers, then runs a beam of width `ef` on layer 0. `M` sets degree.
+- **PQ:** split a vector into `m` sub-vectors, quantise each to one of `k` centroids and store the codes. Queries use a lookup table (asymmetric distance).
+- Memory: 768 float32 dimensions = 3072 bytes; PQ with m=96, k=256 = 96 bytes (32x smaller) plus codebooks.
+
+`vector_index.py` is a teaching implementation: neighbour selection is nearest-M rather than the diversity heuristic production libraries use.
+
+## Illustrative enterprise & FDE scenarios
+- **Product search:** PQ candidates followed by exact rescoring cuts memory on large catalogues.
+- **Air-gapped FDE site:** an in-process index avoids introducing a new database during a pilot.
+
+## Trade-offs
+| Knob | Raising it | Cost |
+|---|---|---|
+| M | better recall | memory |
+| ef_construction | better graph | build time |
+| ef_search | better recall | latency |
+| PQ m | less error | bytes per vector |
+
+## Failure modes and mitigations
+- Restrictive metadata filters starve graph search: filter during traversal or fall back to exact search.
+- Deletes degrade the graph: tombstone and rebuild.
+- Mixing embedding model versions: version the index.
+- Unmeasured recall: compare against brute force on a sample.
+
+## Run
+`python vector_index.py`

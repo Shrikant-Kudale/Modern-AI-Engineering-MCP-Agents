@@ -1,0 +1,30 @@
+# Day 12 — Building a Production-Style Python MCP Server
+
+## Architecture
+```
+client -> FastAPI /mcp -> schema validation -> parameterised SQL (read-only connection) -> SQLite
+```
+Built on Day 11's `mcp_core.py`.
+
+## Design breakdown
+- **Tools** are narrow and intention-revealing (`get_order`, `search_orders`), never `run_sql`.
+- **Schemas** (JSON Schema 2020-12) bound strings, enums and page sizes.
+- **Resources:** `orders://{id}` returns one record with `ttlMs=15000`, `cacheScope=private`.
+- **Cache hints:** `public` only for content identical for every caller.
+- Reads use a read-only SQLite URI, so injection or bugs cannot write.
+
+## Illustrative enterprise & FDE scenarios
+- **Order-status assistant:** agents answer from live records without database credentials.
+- **FDE week one:** read-only tools ship first; mutations wait for approvals (Day 13/18).
+
+## Trade-offs
+Longer TTLs reduce load but serve stale data. Rich tools reduce round trips but widen permissions.
+
+## Failure modes and mitigations
+- Unbounded results: cap `limit`.
+- Cross-tenant leakage: derive tenant from the authenticated principal, not arguments (Day 14).
+- Database locked: set a timeout and return a retryable tool error.
+- This demo has no authentication: keep it on localhost.
+
+## Run
+`uvicorn server:app --port 8000` or `docker compose up --build`

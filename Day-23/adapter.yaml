@@ -1,0 +1,5 @@
+base_model: ${BASE_MODEL}
+lora: {rank: 16, alpha: 32, dropout: 0.05, target_modules: [q_proj, k_proj, v_proj, o_proj]}
+qlora: {load_in_4bit: true, quant_type: nf4, double_quant: true}
+dpo: {beta: 0.1, learning_rate: 5.0e-6}
+merge: {precision: fp16, run_eval_before_publish: true}

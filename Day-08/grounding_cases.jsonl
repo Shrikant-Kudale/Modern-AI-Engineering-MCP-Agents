@@ -1,0 +1,3 @@
+{"claim": "Disputes must be filed within 60 days", "evidence": "Card disputes must be filed within 60 days of the statement date.", "supported": true}
+{"claim": "Disputes must be filed within 90 days", "evidence": "Card disputes must be filed within 60 days of the statement date.", "supported": false}
+{"claim": "Fees are refunded instantly", "evidence": "Card disputes must be filed within 60 days of the statement date.", "supported": false}

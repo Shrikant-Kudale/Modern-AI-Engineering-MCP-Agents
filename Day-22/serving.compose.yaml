@@ -1,0 +1,15 @@
+# OpenAI-compatible serving. Pin the image tag you have validated and set MODEL_ID.
+services:
+  vllm:
+    image: vllm/vllm-openai:${VLLM_TAG:?set a validated image tag}
+    command: >
+      --model ${MODEL_ID:?set a model id}
+      --max-model-len 8192
+      --gpu-memory-utilization 0.85
+      --enable-prefix-caching
+    ports: ["127.0.0.1:8300:8000"]
+    ipc: host
+    deploy:
+      resources:
+        reservations:
+          devices: [{driver: nvidia, count: 1, capabilities: [gpu]}]

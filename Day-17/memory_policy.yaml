@@ -1,0 +1,4 @@
+short_term: {max_tokens: 500}
+episodic: {half_life_days: 7, retention_days: 180}
+semantic: {require_source: true}
+procedural: {min_candidate_runs: 5, human_approval_required: true}

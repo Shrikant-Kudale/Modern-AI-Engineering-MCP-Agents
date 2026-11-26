@@ -76,3 +76,4 @@ Protocol code (Days 11-14 and 20) is a compact educational subset of MCP 2026-07
 | [Day-28](Day-28/README.md) | 2026-09-28 | FDE: Legacy ERP/CRM Integration & Shadow Mode |
 | [Day-29](Day-29/README.md) | 2026-09-29 | FDE: Production Hardening, FinOps & Handover |
 | [Day-30](Day-30/README.md) | 2026-09-30 | Capstone: Enterprise FDE Support & Operations Copilot |
+# Modern-AI-Engineering-MCP-Agents

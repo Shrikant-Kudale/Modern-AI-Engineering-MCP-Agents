@@ -1,0 +1,27 @@
+{
+  "day": 12,
+  "curriculum_date": "2026-09-12",
+  "topic": "Production Python MCP Server: Tools, Resources & Cache Hints",
+  "commit_groups": [
+    {
+      "message": "docs(day-12): add guide to Production Python MCP Server: Tools, Resources & Cache Hints",
+      "files": [
+        "README.md",
+        "metadata.json"
+      ]
+    },
+    {
+      "message": "feat(day-12): add read-only orders server",
+      "files": [
+        "server.py"
+      ]
+    },
+    {
+      "message": "chore(day-12): add container configuration",
+      "files": [
+        "Dockerfile",
+        "docker-compose.yaml"
+      ]
+    }
+  ]
+}

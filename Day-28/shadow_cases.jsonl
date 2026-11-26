@@ -1,0 +1,3 @@
+{"id": "c1", "input": {"status": "credit_hold"}, "human_decision": "hold"}
+{"id": "c2", "input": {"status": "active"}, "human_decision": "release"}
+{"id": "c3", "input": {"status": "credit_hold"}, "human_decision": "release"}

@@ -1,0 +1,27 @@
+{
+  "day": 2,
+  "curriculum_date": "2026-09-02",
+  "topic": "Structured Outputs, Constrained Decoding & Function Calling",
+  "commit_groups": [
+    {
+      "message": "docs(day-02): add guide to Structured Outputs, Constrained Decoding & Function Calling",
+      "files": [
+        "README.md",
+        "metadata.json"
+      ]
+    },
+    {
+      "message": "feat(day-02): add validation loop and grammar masking",
+      "files": [
+        "grammar_fsm.py",
+        "structured_tools.py"
+      ]
+    },
+    {
+      "message": "chore(day-02): add refund tool JSON Schema",
+      "files": [
+        "schemas/refund_tool.schema.json"
+      ]
+    }
+  ]
+}

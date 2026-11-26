@@ -1,0 +1,9 @@
+{
+  "aliases": {"acme": "Acme Metals", "acme metals ltd": "Acme Metals"},
+  "documents": [
+    {"id": "po-77", "text": "Acme Metals Ltd supplies Rotor R9."},
+    {"id": "bom-3", "text": "Rotor R9 is part of Pump P-200. Pump P-200 is part of Cooling Skid C1."},
+    {"id": "org-1", "text": "Cooling Skid C1 is owned by Plant Pune."},
+    {"id": "it-5", "text": "Billing API depends on Ledger DB. Ledger DB is owned by Finance Platform."}
+  ]
+}

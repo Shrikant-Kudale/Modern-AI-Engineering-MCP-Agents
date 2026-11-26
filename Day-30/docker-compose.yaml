@@ -1,0 +1,7 @@
+services:
+  copilot:
+    build:
+      context: ..
+      dockerfile: Day-30/Dockerfile
+    ports: ["127.0.0.1:8400:8400"]
+    restart: unless-stopped

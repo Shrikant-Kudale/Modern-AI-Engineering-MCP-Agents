@@ -1,0 +1,30 @@
+# Day 22 — Inference Optimization: Quantization, vLLM, KV Cache & Edge SLMs
+
+## Formats
+| Format | Idea | Typical home |
+|---|---|---|
+| FP8 | 8-bit floating point weights/activations | recent data-centre GPUs |
+| AWQ | activation-aware 4-bit weights | GPU serving with less memory |
+| GGUF | container with many quantisation levels | llama.cpp on CPU, Apple silicon, edge |
+
+## Mechanics
+- KV bytes = `2 x layers x kv_heads x head_dim x bytes x tokens x sequences`.
+- **Continuous batching** admits and retires sequences at each decoding step.
+- **PagedAttention** stores KV blocks in fixed-size pages, cutting fragmentation and allowing shared prefixes.
+
+`capacity.py` gives planning estimates; benchmark on target hardware. Serving flags change between releases, so check them against your installed version.
+
+## Illustrative enterprise & FDE scenarios
+- **Factory edge:** a small GGUF model summarises fault logs offline.
+- **VPC deployment:** an OpenAI-compatible endpoint keeps data in the customer network.
+
+## Trade-offs
+Quantisation saves memory and can raise throughput, with task-dependent quality loss. Longer context reduces concurrency.
+
+## Failure modes and mitigations
+- Out of memory under load: cap sequences and context, leave headroom.
+- Silent quality regression: run Day 25 evals per format.
+- Long prompts starving short ones: chunked prefill.
+
+## Run
+`python capacity.py`; `docker compose -f serving.compose.yaml up` (GPU host)

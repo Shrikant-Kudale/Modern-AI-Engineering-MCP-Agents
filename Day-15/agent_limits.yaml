@@ -1,0 +1,3 @@
+react: {max_steps: 6, detect_repeated_actions: true}
+plan_and_execute: {max_replans: 2}
+reflection: {max_rounds: 3}

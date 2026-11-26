@@ -1,0 +1,26 @@
+{
+  "day": 27,
+  "curriculum_date": "2026-09-27",
+  "topic": "FDE: Discovery, Scoping & Rapid Prototyping",
+  "commit_groups": [
+    {
+      "message": "docs(day-27): add guide to FDE: Discovery, Scoping & Rapid Prototyping",
+      "files": [
+        "README.md",
+        "metadata.json"
+      ]
+    },
+    {
+      "message": "feat(day-27): add use-case scoring model",
+      "files": [
+        "scoping.py"
+      ]
+    },
+    {
+      "message": "chore(day-27): add discovery worksheet",
+      "files": [
+        "discovery.yaml"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "day": 13,
+  "curriculum_date": "2026-09-13",
+  "topic": "MCP Multi Round-Trip Requests, Elicitation & Tasks",
+  "commit_groups": [
+    {
+      "message": "docs(day-13): add guide to MCP Multi Round-Trip Requests, Elicitation & Tasks",
+      "files": [
+        "README.md",
+        "metadata.json"
+      ]
+    },
+    {
+      "message": "feat(day-13): add elicitation and task polling",
+      "files": [
+        "mrtr_client.py",
+        "tasks_server.py"
+      ]
+    },
+    {
+      "message": "chore(day-13): add input_required example",
+      "files": [
+        "input_required_example.json"
+      ]
+    }
+  ]
+}

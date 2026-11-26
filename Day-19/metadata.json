@@ -1,0 +1,26 @@
+{
+  "day": 19,
+  "curriculum_date": "2026-09-19",
+  "topic": "Multi-Agent Orchestration: Supervisor, Swarm, Hierarchical, Debate",
+  "commit_groups": [
+    {
+      "message": "docs(day-19): add guide to Multi-Agent Orchestration: Supervisor, Swarm, Hierarchical, Debate",
+      "files": [
+        "README.md",
+        "metadata.json"
+      ]
+    },
+    {
+      "message": "feat(day-19): add bounded orchestration topologies",
+      "files": [
+        "orchestrator.py"
+      ]
+    },
+    {
+      "message": "chore(day-19): add team configuration",
+      "files": [
+        "team.yaml"
+      ]
+    }
+  ]
+}

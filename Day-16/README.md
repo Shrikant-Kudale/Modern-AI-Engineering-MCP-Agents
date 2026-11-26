@@ -1,0 +1,31 @@
+# Day 16 — Stateful Orchestration with LangGraph-Style State Machines
+
+## Architecture
+```
+START -> draft -> review --revise--> draft
+                     \--approve--> END
+```
+
+## Algorithm breakdown
+- Nodes return **partial updates**; per-key **reducers** merge them (append vs replace).
+- **Conditional edges** choose the next node from state.
+- A **checkpoint** is stored after every node: thread, step, state, next node.
+- **Resume** loads the latest checkpoint. **Time travel** forks from an earlier step into a new thread, leaving history intact.
+
+`state_graph.py` is a from-scratch teaching engine, not the LangGraph library. It runs one node at a time.
+
+## Illustrative enterprise & FDE scenarios
+- **Claims workflow:** a crash resumes at the failed node.
+- **Debugging a customer incident:** replay from the step before the bad decision with a patched state.
+
+## Trade-offs
+Checkpoint-per-node gives recovery and audit at the cost of storage and write latency.
+
+## Failure modes and mitigations
+- Repeated side effects on resume: use idempotency keys.
+- Non-serialisable state: restrict to JSON.
+- Runaway cycles: recursion limit.
+- Schema changes: version checkpoints.
+
+## Run
+`python state_graph.py`

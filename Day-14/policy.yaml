@@ -1,0 +1,8 @@
+resource: "http://localhost:8100/mcp"
+issuer: "https://auth.example.com"
+upstreams:
+  orders: {url: "http://localhost:8000/mcp", token_env: ORDERS_UPSTREAM_TOKEN}
+  ops: {url: "http://localhost:8001/mcp", token_env: OPS_UPSTREAM_TOKEN}
+roles:
+  analyst: ["orders.get_order", "orders.search_orders"]
+  supervisor: ["orders.get_order", "orders.search_orders", "ops.purge_records"]

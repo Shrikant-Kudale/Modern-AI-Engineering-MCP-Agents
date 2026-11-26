@@ -1,0 +1,27 @@
+# Day 19 — Multi-Agent Orchestration: Supervisor, Swarm, Hierarchical & Debate
+
+| Topology | Control | Best for |
+|---|---|---|
+| Supervisor | one router delegates | clear specialisms |
+| Swarm | agents hand off to peers | fluid conversations |
+| Hierarchical | supervisors of supervisors | large domains |
+| Debate | proposals judged | contested answers |
+
+## Algorithm breakdown
+Every topology runs inside a `Budget` (turns) and a loop detector that fingerprints `(agent, state)`. Agents are functions returning an output and an optional handoff. A hierarchical team is a supervisor wrapped as an agent with `as_agent`.
+
+## Illustrative enterprise & FDE scenarios
+- **Incident response:** researcher gathers evidence, coder proposes a fix, reviewer approves.
+- **Underwriting second opinion:** independent proposals, then a judge.
+
+## Trade-offs
+Multi-agent systems multiply tokens and latency. Use them when specialisation or independent checking measurably beats a single agent.
+
+## Failure modes and mitigations
+- Ping-pong handoffs: loop detection and budgets.
+- Context bloat: pass summaries, not transcripts.
+- Correlated errors in debate: vary models or evidence.
+- Unclear ownership: one component produces the final answer.
+
+## Run
+`python orchestrator.py`

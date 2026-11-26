@@ -1,0 +1,34 @@
+# Day 06 — Hybrid Search (BM25 + Dense) & Reciprocal Rank Fusion
+
+## Architecture
+```
+query -+-> BM25 --------+
+       |                +-> RRF -> top-N -> cross-encoder rerank -> top-k
+       +-> dense cosine +
+```
+
+## Algorithm breakdown
+- BM25: `idf(t) * tf*(k1+1) / (tf + k1*(1 - b + b*len/avg_len))`
+- RRF: `score(d) = sum_i w_i / (k + rank_i(d))`, usually k=60. It uses ranks only, so incompatible score scales do not matter.
+- Reranking reads query and document together; run it on a small candidate set.
+
+The dense encoder here is a hashed character-trigram stand-in; inject a real embedding function and cross-encoder through the constructor and `rerank` argument.
+
+## Illustrative enterprise & FDE scenarios
+- **Parts lookup:** `E31` or a SKU needs lexical match; "motor running hot" needs semantics.
+- **Legal search:** citations stay exact while paraphrases are still found.
+
+## Trade-offs
+| Stage | Latency | Gain |
+|---|---|---|
+| BM25 only | very low | exact terms |
+| + dense | + ANN lookup | paraphrases |
+| + reranker | highest, linear in candidates | precision at top |
+
+## Failure modes and mitigations
+- Tokeniser splits identifiers: keep hyphens and dots inside tokens.
+- Reranker timeout: fall back to fused order.
+- Unbalanced retrievers: tune weights on labelled queries.
+
+## Run
+`python hybrid_search.py`

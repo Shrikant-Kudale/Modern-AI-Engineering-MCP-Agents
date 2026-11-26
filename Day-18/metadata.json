@@ -1,0 +1,27 @@
+{
+  "day": 18,
+  "curriculum_date": "2026-09-18",
+  "topic": "Human-in-the-Loop Approvals & Sandboxed Execution",
+  "commit_groups": [
+    {
+      "message": "docs(day-18): add guide to Human-in-the-Loop Approvals & Sandboxed Execution",
+      "files": [
+        "README.md",
+        "metadata.json"
+      ]
+    },
+    {
+      "message": "feat(day-18): add approval gate and sandbox",
+      "files": [
+        "approvals.py",
+        "sandbox.py"
+      ]
+    },
+    {
+      "message": "chore(day-18): add approval policy",
+      "files": [
+        "approval_policy.yaml"
+      ]
+    }
+  ]
+}

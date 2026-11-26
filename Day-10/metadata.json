@@ -1,0 +1,26 @@
+{
+  "day": 10,
+  "curriculum_date": "2026-09-10",
+  "topic": "Multimodal RAG: Vision-Language Retrieval",
+  "commit_groups": [
+    {
+      "message": "docs(day-10): add guide to Multimodal RAG: Vision-Language Retrieval",
+      "files": [
+        "README.md",
+        "metadata.json"
+      ]
+    },
+    {
+      "message": "feat(day-10): add two-stage page retrieval",
+      "files": [
+        "multimodal_rag.py"
+      ]
+    },
+    {
+      "message": "chore(day-10): add sample page vectors",
+      "files": [
+        "pages.json"
+      ]
+    }
+  ]
+}

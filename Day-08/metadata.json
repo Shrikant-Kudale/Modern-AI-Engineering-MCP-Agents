@@ -1,0 +1,26 @@
+{
+  "day": 8,
+  "curriculum_date": "2026-09-08",
+  "topic": "Corrective RAG, Self-RAG & Citation Grounding",
+  "commit_groups": [
+    {
+      "message": "docs(day-08): add guide to Corrective RAG, Self-RAG & Citation Grounding",
+      "files": [
+        "README.md",
+        "metadata.json"
+      ]
+    },
+    {
+      "message": "feat(day-08): add corrective loop and claim verification",
+      "files": [
+        "crag.py"
+      ]
+    },
+    {
+      "message": "chore(day-08): add grounding cases",
+      "files": [
+        "grounding_cases.jsonl"
+      ]
+    }
+  ]
+}

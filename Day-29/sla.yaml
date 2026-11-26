@@ -1,0 +1,10 @@
+# Example targets; agree real values with the customer.
+slo:
+  availability: 0.995
+  p95_latency_ms: 6000
+  faithfulness_min: 0.85
+severity:
+  sev1: {response_minutes: 15, examples: [unsafe action, data exposure]}
+  sev2: {response_minutes: 60, examples: [primary tier down]}
+  sev3: {response_minutes: 480, examples: [quality drift]}
+limits: {requests_per_second_per_tenant: 5, burst: 20, daily_spend_usd_per_tenant: 50}

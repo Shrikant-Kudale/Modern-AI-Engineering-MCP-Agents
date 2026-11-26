@@ -1,0 +1,27 @@
+{
+  "day": 29,
+  "curriculum_date": "2026-09-29",
+  "topic": "FDE: Production Hardening, FinOps & Handover",
+  "commit_groups": [
+    {
+      "message": "docs(day-29): add guide to FDE: Production Hardening, FinOps & Handover",
+      "files": [
+        "README.md",
+        "metadata.json"
+      ]
+    },
+    {
+      "message": "feat(day-29): add limits, fallbacks and unit economics",
+      "files": [
+        "hardening.py"
+      ]
+    },
+    {
+      "message": "chore(day-29): add runbook and SLA",
+      "files": [
+        "RUNBOOK.md",
+        "sla.yaml"
+      ]
+    }
+  ]
+}

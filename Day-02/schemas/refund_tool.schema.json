@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "issue_refund",
+  "type": "object",
+  "properties": {
+    "order_id": {"type": "string", "pattern": "^ORD-[0-9]{6}$"},
+    "amount": {"type": "number", "exclusiveMinimum": 0, "maximum": 10000},
+    "currency": {"enum": ["INR", "USD", "EUR"]},
+    "reason": {"type": "string", "minLength": 5, "maxLength": 300},
+    "approver": {"type": ["string", "null"]}
+  },
+  "required": ["order_id", "amount", "currency", "reason"],
+  "additionalProperties": false
+}

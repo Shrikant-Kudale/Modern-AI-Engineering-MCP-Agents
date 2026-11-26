@@ -1,0 +1,28 @@
+# Day 18 — Human-in-the-Loop Approvals & Sandboxed Code Execution
+
+## Architecture
+```
+agent proposes action -> policy -> low risk: run | high risk: pending approval -> human -> execute once
+code -> isolated container / microVM (no network, read-only, quotas) -> captured output
+```
+
+## Design breakdown
+- An approval is bound to a hash of the exact action and arguments, expires, and is consumed once.
+- Requesters cannot approve their own actions.
+- `sandbox.py` builds a locked-down `docker run`. A plain subprocess is not a security boundary, so there is no unsandboxed fallback. For hostile code prefer microVMs or a user-space kernel runtime.
+
+## Illustrative enterprise & FDE scenarios
+- **Payments:** transfers above a threshold wait for a finance approver.
+- **Data analysis copilot:** generated code runs with no network or credentials.
+
+## Trade-offs
+Gates add delay and reviewer load; set thresholds by reversibility and blast radius.
+
+## Failure modes and mitigations
+- Rubber-stamping: show a clear diff and sample audits.
+- Changed arguments after approval: hash binding.
+- Double execution: atomic state transition.
+- Fork bombs and disk fills: PID, memory, CPU, tmpfs and time limits.
+
+## Run
+`python approvals.py`; `python sandbox.py` requires Docker.

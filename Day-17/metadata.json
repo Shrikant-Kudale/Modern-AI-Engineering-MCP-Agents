@@ -1,0 +1,26 @@
+{
+  "day": 17,
+  "curriculum_date": "2026-09-17",
+  "topic": "Agent Memory Systems",
+  "commit_groups": [
+    {
+      "message": "docs(day-17): add guide to Agent Memory Systems",
+      "files": [
+        "README.md",
+        "metadata.json"
+      ]
+    },
+    {
+      "message": "feat(day-17): add four memory stores",
+      "files": [
+        "memory.py"
+      ]
+    },
+    {
+      "message": "chore(day-17): add retention policy",
+      "files": [
+        "memory_policy.yaml"
+      ]
+    }
+  ]
+}

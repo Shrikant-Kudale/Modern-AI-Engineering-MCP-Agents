@@ -1,0 +1,8 @@
+default_risk: high
+actions:
+  read: {risk: low}
+  payment: {risk: high_above, amount: 1000, approver_role: finance}
+  send_email: {risk: high, approver_role: owner}
+  deploy_prod: {risk: high, approver_role: release_manager}
+approval_ttl_seconds: 900
+self_approval: false

@@ -1,0 +1,27 @@
+{
+  "day": 28,
+  "curriculum_date": "2026-09-28",
+  "topic": "FDE: Legacy ERP/CRM Integration & Shadow Mode",
+  "commit_groups": [
+    {
+      "message": "docs(day-28): add guide to FDE: Legacy ERP/CRM Integration & Shadow Mode",
+      "files": [
+        "README.md",
+        "metadata.json"
+      ]
+    },
+    {
+      "message": "feat(day-28): add legacy adapter and shadow evaluation",
+      "files": [
+        "legacy_server.py",
+        "shadow.py"
+      ]
+    },
+    {
+      "message": "chore(day-28): add shadow cases",
+      "files": [
+        "shadow_cases.jsonl"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "day": 4,
+  "curriculum_date": "2026-09-04",
+  "topic": "Document Ingestion & Layout-Aware Semantic Chunking",
+  "commit_groups": [
+    {
+      "message": "docs(day-04): add guide to Document Ingestion & Layout-Aware Semantic Chunking",
+      "files": [
+        "README.md",
+        "metadata.json"
+      ]
+    },
+    {
+      "message": "feat(day-04): add six chunking strategies",
+      "files": [
+        "chunkers.py"
+      ]
+    },
+    {
+      "message": "chore(day-04): add sample manual",
+      "files": [
+        "sample_manual.md"
+      ]
+    }
+  ]
+}

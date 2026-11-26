@@ -1,0 +1,9 @@
+services:
+  orders-mcp:
+    build:
+      context: ..
+      dockerfile: Day-12/Dockerfile
+    ports: ["127.0.0.1:8000:8000"]
+    environment:
+      ORDERS_DB: /app/Day-12/orders.db
+    restart: unless-stopped

@@ -1,0 +1,7 @@
+entry: draft
+nodes: [draft, review]
+edges:
+  - {from: draft, to: review}
+  - {from: review, to: END, when: approved}
+  - {from: review, to: draft, when: not approved}
+recursion_limit: 25

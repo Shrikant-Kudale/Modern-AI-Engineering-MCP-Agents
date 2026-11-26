@@ -1,0 +1,8 @@
+{
+  "pages": [
+    {"id": "p1", "patches": [[1, 0, 0], [0.8, 0.2, 0]], "text_vector": [0.9, 0.1, 0], "image_path": "pages/p1.png"},
+    {"id": "p2", "patches": [[0, 1, 0], [0, 0.7, 0.3]], "text_vector": [0.1, 0.9, 0], "image_path": "pages/p2.png"},
+    {"id": "p3", "patches": [[0, 0, 1], [0.1, 0.2, 0.9]], "text_vector": [0, 0.2, 0.8], "image_path": "pages/p3.png"}
+  ],
+  "query": {"text": "Which diagram shows the relay wiring?", "tokens": [[0, 0.1, 1], [0, 0, 0.9]], "vector": [0, 0.1, 0.9]}
+}

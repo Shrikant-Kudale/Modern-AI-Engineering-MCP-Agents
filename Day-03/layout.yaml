@@ -1,0 +1,10 @@
+# Section order for prompt assembly, most stable first.
+sections:
+  - {name: system_policy, stability: release, cacheable: true}
+  - {name: tool_schemas, stability: release, cacheable: true}
+  - {name: reference_docs, stability: daily, cacheable: true}
+  - {name: history_summary, stability: session, cacheable: false}
+  - {name: recent_turns, stability: turn, cacheable: false}
+  - {name: user_query, stability: turn, cacheable: false}
+alerts:
+  min_cached_token_ratio: 0.6

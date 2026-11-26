@@ -1,0 +1,12 @@
+# Illustrative values only.
+min_monthly_value: 50000
+kpi:
+  name: minutes_per_invoice_exception
+  monthly_volume: 3000
+  baseline_minutes: 14
+  target_minutes: 5
+  loaded_cost_per_hour: 600
+  adoption: 0.6
+  run_cost_per_case: 4
+  guardrail: wrong_match_rate_below_1_percent
+data_readiness: {access: 4, coverage: 3, quality: 3, freshness: 4, permissions: 3}

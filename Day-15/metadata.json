@@ -1,0 +1,26 @@
+{
+  "day": 15,
+  "curriculum_date": "2026-09-15",
+  "topic": "Agentic Patterns: ReAct, Plan-and-Execute & Reflection",
+  "commit_groups": [
+    {
+      "message": "docs(day-15): add guide to Agentic Patterns: ReAct, Plan-and-Execute & Reflection",
+      "files": [
+        "README.md",
+        "metadata.json"
+      ]
+    },
+    {
+      "message": "feat(day-15): add three agent loops",
+      "files": [
+        "agents.py"
+      ]
+    },
+    {
+      "message": "chore(day-15): add loop limits",
+      "files": [
+        "agent_limits.yaml"
+      ]
+    }
+  ]
+}

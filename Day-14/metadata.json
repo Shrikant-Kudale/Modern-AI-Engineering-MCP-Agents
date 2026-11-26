@@ -1,0 +1,28 @@
+{
+  "day": 14,
+  "curriculum_date": "2026-09-14",
+  "topic": "Enterprise MCP Gateway, OAuth 2.1 & Governance",
+  "commit_groups": [
+    {
+      "message": "docs(day-14): add guide to Enterprise MCP Gateway, OAuth 2.1 & Governance",
+      "files": [
+        "README.md",
+        "metadata.json"
+      ]
+    },
+    {
+      "message": "feat(day-14): add gateway and OAuth checks",
+      "files": [
+        "gateway.py",
+        "oauth_client.py"
+      ]
+    },
+    {
+      "message": "chore(day-14): add RBAC policy and client metadata",
+      "files": [
+        "client_metadata.json",
+        "policy.yaml"
+      ]
+    }
+  ]
+}

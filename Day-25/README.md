@@ -1,0 +1,27 @@
+# Day 25 — RAG & Agent Evaluation
+
+## Metrics
+| Metric | Question | Definition here |
+|---|---|---|
+| Context precision | are relevant chunks ranked high? | mean precision@k at relevant positions |
+| Context recall | were reference claims retrieved? | supported reference claims / all |
+| Faithfulness | is the answer supported? | supported answer claims / all |
+| Answer relevance | does it address the question? | similarity to the question |
+| Tool selection | right tool? | exact-match accuracy |
+
+These are RAGAS-style metrics implemented from scratch, not the `ragas` library, so scores are not comparable with it. The default judge is lexical; inject an LLM judge and calibrate it against human labels.
+
+## Illustrative enterprise & FDE scenarios
+- **Release gate:** CI blocks a prompt change that drops faithfulness.
+- **FDE acceptance:** the customer signs off on a golden set built from their tickets.
+
+## Trade-offs
+LLM judges cover nuance but cost money and drift. Lexical checks are cheap, stable and shallow.
+
+## Failure modes and mitigations
+- Small datasets: report sample counts and inspect failures.
+- Judge bias: pin version, randomise order, spot-check.
+- Overfitting to the golden set: refresh from production.
+
+## Run
+`python eval_harness.py` (exit code 1 when a threshold fails)

@@ -1,0 +1,14 @@
+{
+  "resultType": "input_required",
+  "inputRequests": {
+    "confirm": {
+      "method": "elicitation/create",
+      "params": {
+        "mode": "form",
+        "message": "Permanently delete records older than 90 days?",
+        "requestedSchema": {"type": "object", "properties": {"confirm": {"type": "boolean"}}, "required": ["confirm"]}
+      }
+    }
+  },
+  "requestState": "<opaque signed value>"
+}

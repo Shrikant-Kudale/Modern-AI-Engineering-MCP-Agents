@@ -1,0 +1,4 @@
+input: {redact_pii: true, on_injection: flag_and_restrict}
+tainted_session: {allowed_tools: [search, get_order, search_orders]}
+output: {block_secrets: true, allowed_link_hosts: [docs.example.com], on_violation: block}
+failure_mode: closed

@@ -1,0 +1,26 @@
+{
+  "day": 26,
+  "curriculum_date": "2026-09-26",
+  "topic": "LLMOps Observability: OpenTelemetry & W3C Trace Context",
+  "commit_groups": [
+    {
+      "message": "docs(day-26): add guide to LLMOps Observability: OpenTelemetry & W3C Trace Context",
+      "files": [
+        "README.md",
+        "metadata.json"
+      ]
+    },
+    {
+      "message": "feat(day-26): add trace propagation and alerts",
+      "files": [
+        "tracing.py"
+      ]
+    },
+    {
+      "message": "chore(day-26): add collector configuration",
+      "files": [
+        "otel-collector.yaml"
+      ]
+    }
+  ]
+}

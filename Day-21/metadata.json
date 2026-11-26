@@ -1,0 +1,26 @@
+{
+  "day": 21,
+  "curriculum_date": "2026-09-21",
+  "topic": "Model Routing, Speculative Decoding & Semantic Caching",
+  "commit_groups": [
+    {
+      "message": "docs(day-21): add guide to Model Routing, Speculative Decoding & Semantic Caching",
+      "files": [
+        "README.md",
+        "metadata.json"
+      ]
+    },
+    {
+      "message": "feat(day-21): add router and semantic cache",
+      "files": [
+        "router_cache.py"
+      ]
+    },
+    {
+      "message": "chore(day-21): add routing configuration",
+      "files": [
+        "router.yaml"
+      ]
+    }
+  ]
+}

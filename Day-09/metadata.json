@@ -1,0 +1,26 @@
+{
+  "day": 9,
+  "curriculum_date": "2026-09-09",
+  "topic": "GraphRAG: Knowledge Graphs & Community Summarization",
+  "commit_groups": [
+    {
+      "message": "docs(day-09): add guide to GraphRAG: Knowledge Graphs & Community Summarization",
+      "files": [
+        "README.md",
+        "metadata.json"
+      ]
+    },
+    {
+      "message": "feat(day-09): add graph extraction and search",
+      "files": [
+        "graphrag.py"
+      ]
+    },
+    {
+      "message": "chore(day-09): add sample documents",
+      "files": [
+        "documents.json"
+      ]
+    }
+  ]
+}

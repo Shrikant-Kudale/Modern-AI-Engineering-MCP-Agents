@@ -1,0 +1,28 @@
+{
+  "day": 11,
+  "curriculum_date": "2026-09-11",
+  "topic": "MCP 2026-07-28: Stateless Core & Primitives",
+  "commit_groups": [
+    {
+      "message": "docs(day-11): add guide to MCP 2026-07-28: Stateless Core & Primitives",
+      "files": [
+        "README.md",
+        "metadata.json"
+      ]
+    },
+    {
+      "message": "feat(day-11): add stateless server core and client",
+      "files": [
+        "demo_server.py",
+        "mcp_client.py",
+        "mcp_core.py"
+      ]
+    },
+    {
+      "message": "chore(day-11): add discover request example",
+      "files": [
+        "discover_request.json"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "day": 1,
+  "curriculum_date": "2026-09-01",
+  "topic": "The 2026 Modern AI Engineering Stack & Compound AI Systems",
+  "commit_groups": [
+    {
+      "message": "docs(day-01): add guide to The 2026 Modern AI Engineering Stack & Compound AI Systems",
+      "files": [
+        "README.md",
+        "metadata.json"
+      ]
+    },
+    {
+      "message": "feat(day-01): add compound pipeline and token budget calculator",
+      "files": [
+        "compound_system.py",
+        "token_budget.py"
+      ]
+    },
+    {
+      "message": "chore(day-01): add budget configuration",
+      "files": [
+        "budget.json"
+      ]
+    }
+  ]
+}

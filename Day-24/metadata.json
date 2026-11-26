@@ -1,0 +1,27 @@
+{
+  "day": 24,
+  "curriculum_date": "2026-09-24",
+  "topic": "AI Guardrails: Injection Defense, PII Redaction & Output Safety",
+  "commit_groups": [
+    {
+      "message": "docs(day-24): add guide to AI Guardrails: Injection Defense, PII Redaction & Output Safety",
+      "files": [
+        "README.md",
+        "metadata.json"
+      ]
+    },
+    {
+      "message": "feat(day-24): add layered guardrails",
+      "files": [
+        "guardrails.py"
+      ]
+    },
+    {
+      "message": "chore(day-24): add attack cases and policy",
+      "files": [
+        "attacks.jsonl",
+        "policy.yaml"
+      ]
+    }
+  ]
+}

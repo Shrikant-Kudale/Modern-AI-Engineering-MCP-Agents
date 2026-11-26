@@ -1,0 +1,29 @@
+# Day 24 — AI Guardrails: Injection Defense, PII Redaction & Output Safety
+
+## Architecture
+```
+input -> PII mask -> injection scan -> model <- scanned, delimited RAG/MCP data
+model -> tool policy -> output scan (secrets, PII, exfil links) -> user
+```
+
+## Design breakdown
+No detector stops prompt injection reliably. The durable controls are **least privilege, approvals and egress limits**; pattern scanning is one layer.
+- Retrieved content is data: flag instruction-like text, wrap it in random delimiters, and deny state-changing tools while tainted.
+- PII masking: regex for emails, Indian PAN, phone numbers and Luhn-valid card numbers. Add an NER model for names and addresses.
+- Output: block secrets and links to hosts outside an allowlist.
+- `attacks.jsonl` includes a paraphrased attack that these patterns are not designed to catch, to show the limit.
+
+## Illustrative enterprise & FDE scenarios
+- **Poisoned supplier PDF:** hidden instructions are flagged and the session loses write tools.
+- **Support logs:** PII is masked before leaving the customer boundary.
+
+## Trade-offs
+Stricter rules raise false positives and user friction; measure both with the dataset.
+
+## Failure modes and mitigations
+- Obfuscated or multilingual attacks: layered controls, red-team regularly.
+- Over-redaction: use reversible placeholders held server-side.
+- Guardrail outage: fail closed for risky actions.
+
+## Run
+`python guardrails.py`

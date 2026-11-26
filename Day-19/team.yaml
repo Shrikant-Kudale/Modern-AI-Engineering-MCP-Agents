@@ -1,0 +1,7 @@
+topology: supervisor
+budget: {max_turns: 10, max_repeats: 2}
+agents:
+  researcher: {tools: [search], model_tier: small}
+  coder: {tools: [sandbox], model_tier: large}
+  reviewer: {tools: [], model_tier: large}
+  critic: {tools: [], model_tier: small}

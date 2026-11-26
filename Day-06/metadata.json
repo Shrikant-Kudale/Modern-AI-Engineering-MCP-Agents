@@ -1,0 +1,26 @@
+{
+  "day": 6,
+  "curriculum_date": "2026-09-06",
+  "topic": "Hybrid Search (BM25 + Dense) & Reciprocal Rank Fusion",
+  "commit_groups": [
+    {
+      "message": "docs(day-06): add guide to Hybrid Search (BM25 + Dense) & Reciprocal Rank Fusion",
+      "files": [
+        "README.md",
+        "metadata.json"
+      ]
+    },
+    {
+      "message": "feat(day-06): add BM25, RRF and reranking",
+      "files": [
+        "hybrid_search.py"
+      ]
+    },
+    {
+      "message": "chore(day-06): add sample corpus",
+      "files": [
+        "corpus.jsonl"
+      ]
+    }
+  ]
+}

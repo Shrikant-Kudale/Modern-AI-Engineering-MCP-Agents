@@ -1,0 +1,31 @@
+{
+  "day": 30,
+  "curriculum_date": "2026-09-30",
+  "topic": "Capstone: Enterprise FDE Support & Operations Copilot",
+  "commit_groups": [
+    {
+      "message": "docs(day-30): add guide to Capstone: Enterprise FDE Support & Operations Copilot",
+      "files": [
+        "README.md",
+        "metadata.json"
+      ]
+    },
+    {
+      "message": "feat(day-30): add copilot, API and release gate",
+      "files": [
+        "app.py",
+        "copilot.py",
+        "eval_suite.py"
+      ]
+    },
+    {
+      "message": "chore(day-30): add knowledge, golden cases and containers",
+      "files": [
+        "Dockerfile",
+        "docker-compose.yaml",
+        "golden.jsonl",
+        "knowledge.jsonl"
+      ]
+    }
+  ]
+}

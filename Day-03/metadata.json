@@ -1,0 +1,26 @@
+{
+  "day": 3,
+  "curriculum_date": "2026-09-03",
+  "topic": "Context Engineering, Prompt Caching & Token Economics",
+  "commit_groups": [
+    {
+      "message": "docs(day-03): add guide to Context Engineering, Prompt Caching & Token Economics",
+      "files": [
+        "README.md",
+        "metadata.json"
+      ]
+    },
+    {
+      "message": "feat(day-03): add context compaction and cost model",
+      "files": [
+        "context_engine.py"
+      ]
+    },
+    {
+      "message": "chore(day-03): add prompt layout policy",
+      "files": [
+        "layout.yaml"
+      ]
+    }
+  ]
+}
