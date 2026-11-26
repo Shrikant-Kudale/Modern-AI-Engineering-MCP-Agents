@@ -1,0 +1,410 @@
+{
+  "name": "Modern-AI-Engineering-MCP-Agents",
+  "description": "30-day curriculum on compound AI systems, RAG, MCP, A2A, agents, LLMOps and Forward Deployed Engineering.",
+  "topics": [
+    "ai-engineering",
+    "rag",
+    "graphrag",
+    "mcp",
+    "a2a",
+    "agents",
+    "llmops",
+    "guardrails",
+    "evaluation",
+    "fde"
+  ],
+  "curriculum_month": "2026-09",
+  "curriculum_date_range": {
+    "start": "2026-09-01",
+    "end": "2026-09-30"
+  },
+  "date_note": "Dates are curriculum schedule slots. They do not record when files were written or committed.",
+  "generated_on": "2026-11-27",
+  "author": {
+    "name": "Repository maintainer",
+    "ai_assistance": "Initial draft generated with Claude"
+  },
+  "manifest": [
+    {
+      "day": 1,
+      "folder": "Day-01",
+      "curriculum_date": "2026-09-01",
+      "topic": "The 2026 Modern AI Engineering Stack & Compound AI Systems",
+      "files": [
+        "README.md",
+        "budget.json",
+        "compound_system.py",
+        "metadata.json",
+        "token_budget.py"
+      ]
+    },
+    {
+      "day": 2,
+      "folder": "Day-02",
+      "curriculum_date": "2026-09-02",
+      "topic": "Structured Outputs, Constrained Decoding & Function Calling",
+      "files": [
+        "README.md",
+        "grammar_fsm.py",
+        "metadata.json",
+        "schemas/refund_tool.schema.json",
+        "structured_tools.py"
+      ]
+    },
+    {
+      "day": 3,
+      "folder": "Day-03",
+      "curriculum_date": "2026-09-03",
+      "topic": "Context Engineering, Prompt Caching & Token Economics",
+      "files": [
+        "README.md",
+        "context_engine.py",
+        "layout.yaml",
+        "metadata.json"
+      ]
+    },
+    {
+      "day": 4,
+      "folder": "Day-04",
+      "curriculum_date": "2026-09-04",
+      "topic": "Document Ingestion & Layout-Aware Semantic Chunking",
+      "files": [
+        "README.md",
+        "chunkers.py",
+        "metadata.json",
+        "sample_manual.md"
+      ]
+    },
+    {
+      "day": 5,
+      "folder": "Day-05",
+      "curriculum_date": "2026-09-05",
+      "topic": "Embeddings, Vector Databases & HNSW/PQ Internals",
+      "files": [
+        "README.md",
+        "index_profiles.yaml",
+        "metadata.json",
+        "vector_index.py"
+      ]
+    },
+    {
+      "day": 6,
+      "folder": "Day-06",
+      "curriculum_date": "2026-09-06",
+      "topic": "Hybrid Search (BM25 + Dense) & Reciprocal Rank Fusion",
+      "files": [
+        "README.md",
+        "corpus.jsonl",
+        "hybrid_search.py",
+        "metadata.json"
+      ]
+    },
+    {
+      "day": 7,
+      "folder": "Day-07",
+      "curriculum_date": "2026-09-07",
+      "topic": "Query Transformation: HyDE, Step-Back, Multi-Query, Decomposition",
+      "files": [
+        "README.md",
+        "metadata.json",
+        "prompts.json",
+        "query_transforms.py"
+      ]
+    },
+    {
+      "day": 8,
+      "folder": "Day-08",
+      "curriculum_date": "2026-09-08",
+      "topic": "Corrective RAG, Self-RAG & Citation Grounding",
+      "files": [
+        "README.md",
+        "crag.py",
+        "grounding_cases.jsonl",
+        "metadata.json"
+      ]
+    },
+    {
+      "day": 9,
+      "folder": "Day-09",
+      "curriculum_date": "2026-09-09",
+      "topic": "GraphRAG: Knowledge Graphs & Community Summarization",
+      "files": [
+        "README.md",
+        "documents.json",
+        "graphrag.py",
+        "metadata.json"
+      ]
+    },
+    {
+      "day": 10,
+      "folder": "Day-10",
+      "curriculum_date": "2026-09-10",
+      "topic": "Multimodal RAG: Vision-Language Retrieval",
+      "files": [
+        "README.md",
+        "metadata.json",
+        "multimodal_rag.py",
+        "pages.json"
+      ]
+    },
+    {
+      "day": 11,
+      "folder": "Day-11",
+      "curriculum_date": "2026-09-11",
+      "topic": "MCP 2026-07-28: Stateless Core & Primitives",
+      "files": [
+        "README.md",
+        "demo_server.py",
+        "discover_request.json",
+        "mcp_client.py",
+        "mcp_core.py",
+        "metadata.json"
+      ]
+    },
+    {
+      "day": 12,
+      "folder": "Day-12",
+      "curriculum_date": "2026-09-12",
+      "topic": "Production Python MCP Server: Tools, Resources & Cache Hints",
+      "files": [
+        "Dockerfile",
+        "README.md",
+        "docker-compose.yaml",
+        "metadata.json",
+        "server.py"
+      ]
+    },
+    {
+      "day": 13,
+      "folder": "Day-13",
+      "curriculum_date": "2026-09-13",
+      "topic": "MCP Multi Round-Trip Requests, Elicitation & Tasks",
+      "files": [
+        "README.md",
+        "input_required_example.json",
+        "metadata.json",
+        "mrtr_client.py",
+        "tasks_server.py"
+      ]
+    },
+    {
+      "day": 14,
+      "folder": "Day-14",
+      "curriculum_date": "2026-09-14",
+      "topic": "Enterprise MCP Gateway, OAuth 2.1 & Governance",
+      "files": [
+        "README.md",
+        "client_metadata.json",
+        "gateway.py",
+        "metadata.json",
+        "oauth_client.py",
+        "policy.yaml"
+      ]
+    },
+    {
+      "day": 15,
+      "folder": "Day-15",
+      "curriculum_date": "2026-09-15",
+      "topic": "Agentic Patterns: ReAct, Plan-and-Execute & Reflection",
+      "files": [
+        "README.md",
+        "agent_limits.yaml",
+        "agents.py",
+        "metadata.json"
+      ]
+    },
+    {
+      "day": 16,
+      "folder": "Day-16",
+      "curriculum_date": "2026-09-16",
+      "topic": "Stateful Orchestration with LangGraph-Style State Machines",
+      "files": [
+        "README.md",
+        "graph.yaml",
+        "metadata.json",
+        "state_graph.py"
+      ]
+    },
+    {
+      "day": 17,
+      "folder": "Day-17",
+      "curriculum_date": "2026-09-17",
+      "topic": "Agent Memory Systems",
+      "files": [
+        "README.md",
+        "memory.py",
+        "memory_policy.yaml",
+        "metadata.json"
+      ]
+    },
+    {
+      "day": 18,
+      "folder": "Day-18",
+      "curriculum_date": "2026-09-18",
+      "topic": "Human-in-the-Loop Approvals & Sandboxed Execution",
+      "files": [
+        "README.md",
+        "approval_policy.yaml",
+        "approvals.py",
+        "metadata.json",
+        "sandbox.py"
+      ]
+    },
+    {
+      "day": 19,
+      "folder": "Day-19",
+      "curriculum_date": "2026-09-19",
+      "topic": "Multi-Agent Orchestration: Supervisor, Swarm, Hierarchical, Debate",
+      "files": [
+        "README.md",
+        "metadata.json",
+        "orchestrator.py",
+        "team.yaml"
+      ]
+    },
+    {
+      "day": 20,
+      "folder": "Day-20",
+      "curriculum_date": "2026-09-20",
+      "topic": "Agent2Agent (A2A v1.0) Interoperability",
+      "files": [
+        "README.md",
+        "a2a_client.py",
+        "a2a_server.py",
+        "agent_card.json",
+        "card_signing.py",
+        "metadata.json"
+      ]
+    },
+    {
+      "day": 21,
+      "folder": "Day-21",
+      "curriculum_date": "2026-09-21",
+      "topic": "Model Routing, Speculative Decoding & Semantic Caching",
+      "files": [
+        "README.md",
+        "metadata.json",
+        "router.yaml",
+        "router_cache.py"
+      ]
+    },
+    {
+      "day": 22,
+      "folder": "Day-22",
+      "curriculum_date": "2026-09-22",
+      "topic": "Inference Optimization: Quantization, vLLM, KV Cache, Edge SLMs",
+      "files": [
+        "README.md",
+        "capacity.py",
+        "metadata.json",
+        "serving.compose.yaml"
+      ]
+    },
+    {
+      "day": 23,
+      "folder": "Day-23",
+      "curriculum_date": "2026-09-23",
+      "topic": "Fine-Tuning & Alignment: LoRA, QLoRA, DPO, Distillation",
+      "files": [
+        "README.md",
+        "adapter.yaml",
+        "distill.py",
+        "metadata.json",
+        "seed_tasks.jsonl"
+      ]
+    },
+    {
+      "day": 24,
+      "folder": "Day-24",
+      "curriculum_date": "2026-09-24",
+      "topic": "AI Guardrails: Injection Defense, PII Redaction & Output Safety",
+      "files": [
+        "README.md",
+        "attacks.jsonl",
+        "guardrails.py",
+        "metadata.json",
+        "policy.yaml"
+      ]
+    },
+    {
+      "day": 25,
+      "folder": "Day-25",
+      "curriculum_date": "2026-09-25",
+      "topic": "RAG & Agent Evaluation",
+      "files": [
+        "README.md",
+        "eval.yaml",
+        "eval_harness.py",
+        "golden.jsonl",
+        "metadata.json"
+      ]
+    },
+    {
+      "day": 26,
+      "folder": "Day-26",
+      "curriculum_date": "2026-09-26",
+      "topic": "LLMOps Observability: OpenTelemetry & W3C Trace Context",
+      "files": [
+        "README.md",
+        "metadata.json",
+        "otel-collector.yaml",
+        "tracing.py"
+      ]
+    },
+    {
+      "day": 27,
+      "folder": "Day-27",
+      "curriculum_date": "2026-09-27",
+      "topic": "FDE: Discovery, Scoping & Rapid Prototyping",
+      "files": [
+        "README.md",
+        "discovery.yaml",
+        "metadata.json",
+        "scoping.py"
+      ]
+    },
+    {
+      "day": 28,
+      "folder": "Day-28",
+      "curriculum_date": "2026-09-28",
+      "topic": "FDE: Legacy ERP/CRM Integration & Shadow Mode",
+      "files": [
+        "README.md",
+        "legacy_server.py",
+        "metadata.json",
+        "shadow.py",
+        "shadow_cases.jsonl"
+      ]
+    },
+    {
+      "day": 29,
+      "folder": "Day-29",
+      "curriculum_date": "2026-09-29",
+      "topic": "FDE: Production Hardening, FinOps & Handover",
+      "files": [
+        "README.md",
+        "RUNBOOK.md",
+        "hardening.py",
+        "metadata.json",
+        "sla.yaml"
+      ]
+    },
+    {
+      "day": 30,
+      "folder": "Day-30",
+      "curriculum_date": "2026-09-30",
+      "topic": "Capstone: Enterprise FDE Support & Operations Copilot",
+      "files": [
+        "Dockerfile",
+        "README.md",
+        "app.py",
+        "copilot.py",
+        "docker-compose.yaml",
+        "eval_suite.py",
+        "golden.jsonl",
+        "knowledge.jsonl",
+        "metadata.json"
+      ]
+    }
+  ]
+}
