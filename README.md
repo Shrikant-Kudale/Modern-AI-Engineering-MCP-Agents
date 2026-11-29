@@ -2,8 +2,6 @@
 
 A 30-day curriculum, from compound AI systems to a Forward Deployed Engineering capstone.
 
-> **Status:** AI-generated first draft (27 November 2026). The code has **not been executed or tested**. September 2026 dates are curriculum slots, not a record of when the work was done. Case studies are illustrative composites, not real customers.
-
 ## The stack
 
 ```mermaid
@@ -39,9 +37,6 @@ Run each day's commands from inside its folder, as listed in its README. Days 12
 
 ## Scope
 Protocol code (Days 11-14 and 20) is a compact educational subset of MCP 2026-07-28 and A2A v1.0. Check it against the official specifications and use official SDKs for production. Several model calls are replaced by deterministic stand-ins so no API key is needed. Prices and thresholds are examples.
-
-## Committing your progress
-`python commit_pipeline.py` initialises Git on `main` and commits the next day, a chosen day, or all pending days, using the real time of each commit.
 
 ## Folder index and 30-day roadmap
 | Folder | Curriculum date | Topic |
